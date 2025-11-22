@@ -1,0 +1,3827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informe-Task4 John Aguirre</title>
+<link
+	href="Informe-Task4%20John%20Aguirre_d/normalize/normalize.css" rel="stylesheet">
+<link
+	href="Informe-Task4%20John%20Aguirre_d/themes/original/main.css" rel="stylesheet">
+<link
+	href="Informe-Task4%20John%20Aguirre_d/themes/original/colors.css" rel="stylesheet">
+</head>
+<body>
+	<header>
+		<h1>Informe-Task4 John Aguirre</h1>
+		<p>
+			<span>Generated with</span> <a href="https://zaproxy.org"><img
+				src="Informe-Task4%20John%20Aguirre_d/zap32x32.png" alt="The ZAP logo" class="zap-logo">ZAP</a>
+			<span>on sáb 22 nov 2025, at 15:36:39</span>
+		</p>
+		<p>ZAP Versión: 2.16.1</p>
+		<p>
+			ZAP by <a href="https://checkmarx.com/">Checkmarx</a>
+		</p>
+	</header>
+
+	<main>
+
+		<section id="contents" class="contents">
+			<h2>Contents</h2>
+			<nav>
+				<ol>
+					<li><a
+						href="#about-this-report">About This Report</a>
+						<ol>
+							
+							<li><a
+								href="#report-parameters">Report Parameters</a></li>
+						</ol></li>
+					<data-th-block>
+					<li><a
+						href="#summaries">Summaries</a>
+						<ol>
+							<li><a
+								href="#risk-confidence-counts">Alert Counts by Risk and Confidence</a></li>
+							<li><a
+								href="#site-risk-counts">Alert Counts by Site and Risk</a></li>
+							<li><a
+								href="#alert-type-counts">Alert Counts by Alert Type</a></li>
+						</ol></li>
+					<li><a
+						href="#alerts">Alerts</a>
+						<ol>
+							
+							
+							
+							
+							
+							
+							
+							<li><a
+								href="#alerts--risk-3-confidence-2"><span>Risk</span>=<span
+									class="risk-level">Alto</span>, <span>Confidence</span>=<span
+									class="confidence-level">Media</span> <span>(1)</span></a></li>
+							
+							
+							  
+							
+							
+							
+							
+							<li><a
+								href="#alerts--risk-2-confidence-3"><span>Risk</span>=<span
+									class="risk-level">Medio</span>, <span>Confidence</span>=<span
+									class="confidence-level">Alta</span> <span>(1)</span></a></li>
+							
+							<li><a
+								href="#alerts--risk-2-confidence-2"><span>Risk</span>=<span
+									class="risk-level">Medio</span>, <span>Confidence</span>=<span
+									class="confidence-level">Media</span> <span>(2)</span></a></li>
+							
+							<li><a
+								href="#alerts--risk-2-confidence-1"><span>Risk</span>=<span
+									class="risk-level">Medio</span>, <span>Confidence</span>=<span
+									class="confidence-level">Baja</span> <span>(1)</span></a></li>
+							  
+							
+							
+							
+							
+							<li><a
+								href="#alerts--risk-1-confidence-3"><span>Risk</span>=<span
+									class="risk-level">Bajo</span>, <span>Confidence</span>=<span
+									class="confidence-level">Alta</span> <span>(1)</span></a></li>
+							
+							<li><a
+								href="#alerts--risk-1-confidence-2"><span>Risk</span>=<span
+									class="risk-level">Bajo</span>, <span>Confidence</span>=<span
+									class="confidence-level">Media</span> <span>(4)</span></a></li>
+							
+							
+							  
+							
+							
+							
+							
+							<li><a
+								href="#alerts--risk-0-confidence-3"><span>Risk</span>=<span
+									class="risk-level">Informativo</span>, <span>Confidence</span>=<span
+									class="confidence-level">Alta</span> <span>(1)</span></a></li>
+							
+							<li><a
+								href="#alerts--risk-0-confidence-2"><span>Risk</span>=<span
+									class="risk-level">Informativo</span>, <span>Confidence</span>=<span
+									class="confidence-level">Media</span> <span>(2)</span></a></li>
+							
+							<li><a
+								href="#alerts--risk-0-confidence-1"><span>Risk</span>=<span
+									class="risk-level">Informativo</span>, <span>Confidence</span>=<span
+									class="confidence-level">Baja</span> <span>(1)</span></a></li>
+							  
+						</ol></li>
+					<li><a
+						href="#appendix">Appendix</a>
+						<ol>
+							<li><a
+								href="#alert-types">Alert Types</a></li>
+						</ol></li>
+					</data-th-block>
+				</ol>
+			</nav>
+		</section>
+
+		<section
+			id="about-this-report" class="about-this-report">
+			<h2>About This Report</h2>
+
+			
+
+			<section
+				id="report-parameters">
+				<h3>Report Parameters</h3>
+				<div class="report-parameters--container">
+					<h4>Contexts</h4>
+					
+					
+					<p>No contexts were selected, so all contexts were included by default.</p>
+					  
+
+					<h4>Sites</h4>
+					
+					<p>The following sites were included:</p>
+					<ul class="sites-list">
+						<li><span class="site">http://www.badstore.net</span></li>
+					</ul>
+					
+					<p>(If no sites were selected, all sites were included by default.)</p>
+					<p>An included site must also be within one of the included contexts for its data to be included in the report.</p>
+
+					<h4>Risk levels</h4>
+					<p>
+						<span>Included</span>:
+						 
+						<span class="included-risk-codes"><span class="risk-level">Alto</span>, <span class="risk-level">Medio</span>, <span class="risk-level">Bajo</span>, <span class="risk-level">Informativo</span></span>
+					</p>
+					<p>
+						<span>Excluded</span>:
+						 <span>None</span>
+						
+					</p>
+
+					<h4>Confidence levels</h4>
+					<p>
+						<span>Included</span>:
+						
+						
+						<span class="included-confidence-codes"><span class="confidence-level">Confirmado por Usuario</span>, <span class="confidence-level">Alta</span>, <span class="confidence-level">Media</span>, <span class="confidence-level">Baja</span></span>
+					</p>
+					<p>
+						<span>Excluded</span>:
+						
+						
+						<span class="included-confidence-codes"> <span class="confidence-level">Confirmado por Usuario</span>, <span class="confidence-level">Alta</span>, <span class="confidence-level">Media</span>, <span class="confidence-level">Baja</span>, <span class="confidence-level">Falso positivo</span></span>
+					</p>
+				</div>
+			</section>
+		</section>
+
+		
+		<section>
+			
+		</section>
+		
+		<section id="summaries" class="summaries">
+			<h2>Summaries</h2>
+
+			<section
+				id="risk-confidence-counts">
+				<h3>Alert Counts by Risk and Confidence</h3>
+				<table class="risk-confidence-counts-table">
+					<caption>
+						<p>This table shows the number of alerts for each level of risk and confidence included in the report.</p>
+						<p>(The percentages in brackets represent the count as a percentage of the total number of alerts included in the report, rounded to one decimal place.)</p>
+					</caption>
+					<colgroup>
+						<col>
+						<col>
+					</colgroup>
+					<colgroup>
+						<col
+							style="width: 14.0%"><col
+							style="width: 14.0%"><col
+							style="width: 14.0%"><col
+							style="width: 14.0%">
+						<col style="width: 14.0%">
+					</colgroup>
+					<thead>
+						<tr>
+							<td colspan="2" rowspan="2"></td>
+							<th scope="colgroup"
+								colspan="5">Confidence</th>
+						</tr>
+						<tr>
+							<th scope="col">Confirmado por Usuario</th>
+							<th scope="col">Alta</th>
+							<th scope="col">Media</th>
+							<th scope="col">Baja</th>
+							<th scope="col">Total</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="rowgroup"
+								rowspan="5">Risk</th>
+							<th scope="row">Alto</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(7,1 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>1</span><br> <span class="additional-info-percentages">(7,1 %)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Medio</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(7,1 %)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(14,3 %)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(7,1 %)</span></td>
+							<td><span>4</span><br> <span class="additional-info-percentages">(28,6 %)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Bajo</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(7,1 %)</span></td>
+							<td><span>4</span><br> <span
+								class="additional-info-percentages">(28,6 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>5</span><br> <span class="additional-info-percentages">(35,7 %)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Informativo</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(7,1 %)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(14,3 %)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(7,1 %)</span></td>
+							<td><span>4</span><br> <span class="additional-info-percentages">(28,6 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row">Total</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>3</span><br> <span
+								class="additional-info-percentages">(21,4 %)</span></td>
+							<td><span>9</span><br> <span
+								class="additional-info-percentages">(64,3 %)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(14,3 %)</span></td>
+							<td><span>14</span><br> <span
+								class="additional-info-percentages">(100%)</span></td>
+						</tr>
+					</tbody>
+				</table>
+			</section>
+
+			<section
+				id="site-risk-counts">
+				<h3>Alert Counts by Site and Risk</h3>
+				<table class="site-risk-counts-table">
+					<caption>
+						<p>This table shows, for each site for which one or more alerts were raised, the number of alerts raised at each risk level.</p>
+						<p>Alerts with a confidence level of &quot;False Positive&quot; have been excluded from these counts.</p>
+						<p>(The numbers in brackets are the number of alerts raised for the site at or above that risk level.)</p>
+					</caption>
+					<colgroup>
+						<col>
+						<col>
+					</colgroup>
+					<colgroup>
+						<col
+							style="width: 16.25%"><col
+							style="width: 16.25%"><col
+							style="width: 16.25%"><col
+							style="width: 16.25%">
+					</colgroup>
+					<thead>
+						<tr>
+							<td colspan="2" rowspan="2"></td>
+							<th scope="colgroup" colspan="4">Risk</th>
+						</tr>
+						<tr>
+							<th scope="col">
+								<span>Alto</span><br>  <span
+									class="additional-info-percentages">(= Alto)</span>  
+							</th>
+							<th scope="col">
+								<span>Medio</span><br>   <span
+									class="additional-info-percentages">(&gt;= Medio)</span> 
+							</th>
+							<th scope="col">
+								<span>Bajo</span><br>   <span
+									class="additional-info-percentages">(&gt;= Bajo)</span> 
+							</th>
+							<th scope="col">
+								<span>Informativo</span><br>   <span
+									class="additional-info-percentages">(&gt;= Informativo)</span> 
+							</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="rowgroup"
+								rowspan="1">Site</th>
+							<th scope="row">http://www.badstore.net</th>
+							
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(1)</span></td>
+							<td><span>4</span><br> <span
+								class="additional-info-percentages">(5)</span></td>
+							<td><span>5</span><br> <span
+								class="additional-info-percentages">(10)</span></td>
+							<td><span>4</span><br> <span
+								class="additional-info-percentages">(14)</span></td>
+							
+						</tr>
+					</tbody>
+				</table>
+			</section>
+
+			<section
+				id="alert-type-counts">
+				<h3>Alert Counts by Alert Type</h3>
+				<table class="alert-type-counts-table">
+					<caption>
+						<p>This table shows the number of alerts of each alert type, together with the alert type&#39;s risk level.</p>
+						<p>(The percentages in brackets represent each count as a percentage, rounded to one decimal place, of the total number of alerts included in this report.)</p>
+					</caption>
+					<thead>
+						<tr>
+							<th scope="col">Alert type</th>
+							<th scope="col">Risk</th>
+							<th scope="col">Count</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-0">SQL Injection - MySQL</a></th>
+							<td class="risk-level">Alto</td>
+							<td><span>6</span><br> <span
+								class="additional-info-percentages">(42,9 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-1">Ausencia de Tokens Anti-CSRF</a></th>
+							<td class="risk-level">Medio</td>
+							<td><span>10</span><br> <span
+								class="additional-info-percentages">(71,4 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-2">Cabecera Content Security Policy (CSP) no configurada</a></th>
+							<td class="risk-level">Medio</td>
+							<td><span>42</span><br> <span
+								class="additional-info-percentages">(300,0 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-3">Directory Browsing (Exploración de directorios)</a></th>
+							<td class="risk-level">Medio</td>
+							<td><span>6</span><br> <span
+								class="additional-info-percentages">(42,9 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-4">Falta de cabecera Anti-Clickjacking</a></th>
+							<td class="risk-level">Medio</td>
+							<td><span>37</span><br> <span
+								class="additional-info-percentages">(264,3 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-5">Cookie Sin Flag HttpOnly</a></th>
+							<td class="risk-level">Bajo</td>
+							<td><span>4</span><br> <span
+								class="additional-info-percentages">(28,6 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-6">Cookie sin el atributo SameSite</a></th>
+							<td class="risk-level">Bajo</td>
+							<td><span>4</span><br> <span
+								class="additional-info-percentages">(28,6 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-7">El servidor filtra información de versión a través del campo &quot;Server&quot; del encabezado de respuesta HTTP</a></th>
+							<td class="risk-level">Bajo</td>
+							<td><span>63</span><br> <span
+								class="additional-info-percentages">(450,0 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-8">Falta encabezado X-Content-Type-Options</a></th>
+							<td class="risk-level">Bajo</td>
+							<td><span>54</span><br> <span
+								class="additional-info-percentages">(385,7 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-9">Revelación de IP privada</a></th>
+							<td class="risk-level">Bajo</td>
+							<td><span>10</span><br> <span
+								class="additional-info-percentages">(71,4 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-10">Aplicación Web Moderna</a></th>
+							<td class="risk-level">Informativo</td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(14,3 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-11">Atributo de elemento HTML controlable por el usuario (XSS potencial)</a></th>
+							<td class="risk-level">Informativo</td>
+							<td><span>45</span><br> <span
+								class="additional-info-percentages">(321,4 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-12">Petición de Autenticación Identificada</a></th>
+							<td class="risk-level">Informativo</td>
+							<td><span>3</span><br> <span
+								class="additional-info-percentages">(21,4 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-13">Respuesta de Gestión de Sesión Identificada</a></th>
+							<td class="risk-level">Informativo</td>
+							<td><span>5</span><br> <span
+								class="additional-info-percentages">(35,7 %)</span></td>
+						</tr>
+					</tbody>
+					<tfoot>
+						<tr>
+							<th scope="row">Total</th>
+							<td></td>
+							<td>14</td>
+						</tr>
+					</tfoot>
+				</table>
+			</section>
+		</section>
+
+		<section id="alerts" class="alerts">
+			<h2>Alerts</h2>
+			<ol>
+				
+				 
+				
+				
+				
+				
+				<li id="alerts--risk-3-confidence-2">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Alto</span>, <span>Confidence</span>=<span
+							class="confidence-level">Media</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://www.badstore.net</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-0">SQL Injection - MySQL</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://www.badstore.net/cgi-bin/badstore.cgi?action=search&amp;searchquery=%27</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					 <span>POLICY_SEQUENCE = </span>
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/A03_2021-Injection/">OWASP_2021_A03</a></span> 
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#compliance">PCI_DSS</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/89.html">CWE-89</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_CICD = </span>
+				</li>
+				<li>
+					 <span>POLICY_DEV_CICD = </span>
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/07-Input_Validation_Testing/05-Testing_for_SQL_Injection">WSTG-v42-INPV-05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_API = </span>
+				</li>
+				<li>
+					 <span>POLICY_DEV_FULL = </span>
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_QA_FULL = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#compliance">HIPAA</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A1_2017-Injection.html">OWASP_2017_A01</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_DEV_STD = </span>
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>Inyección SQL puede ser posible.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>El RDBMS probablemente es [MySQL], dado que el mensaje de error coincide con la expresión regular [\QYou have an error in your SQL syntax\E] en los resultados HTML. </p>
+
+<p>La vulnerabilidad se detectó manipulando el parámetro para provocar un mensaje de error de base de datos que fue devuelto y reconocido.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (338 bytes)</summary>
+				
+				<pre><code>GET http://www.badstore.net/cgi-bin/badstore.cgi?action=search&amp;searchquery=%27 HTTP/1.1
+host: www.badstore.net
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+referer: http://www.badstore.net/cgi-bin/badstore.cgi
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (162 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Date: Sat, 22 Nov 2025 19:04:54 GMT
+Server: Apache/1.3.28 (Unix) mod_ssl/2.8.15 OpenSSL/0.9.7c
+Content-Type: text/html
+content-length: 475
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (475 bytes)</summary>
+				
+				<pre><code>&lt;H1&gt;Software error:&lt;/H1&gt;
+&lt;CODE&gt;DBD::mysql::st execute failed: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near &#39;&#39;&#39;&#39; IN (itemnum,sdesc,ldesc)&#39; at line 1 at /usr/local/apache/cgi-bin/badstore.cgi line 207.
+&lt;/CODE&gt;
+&lt;P&gt;
+For help, please send mail to the webmaster (&lt;a href=&quot;mailto:root@bubba.bubba.com&quot;&gt;root@bubba.bubba.com&lt;/a&gt;), giving this error message 
+and the time and date of the error.
+
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>searchquery</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Attack</th>
+		<td><pre><code>&#39;</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>You have an error in your SQL syntax</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>No confíe en los datos de entrada del lado del cliente, incluso si existe una validación del lado del cliente.</p>
+
+<p>Como norma general, escriba la verificación de los datos en el lado del servidor.</p>
+
+<p>Si la aplicación usa JDBC, use PreparedStatement o CallableStatement, con parámetros pasados ​​por &#39;?&#39;</p>
+
+<p>Si la aplicación usa ASP, use objetos de comando ADO con verificación de tipo fuerte y consultas parametrizadas.</p>
+
+<p>Si se pueden usar los procedimientos almacenados de la base de datos, utilícelos.</p>
+
+<p>¡*No* concatene cadenas en consultas en el procedimiento almacenado, o use &#39;exec&#39;, &#39;exex immediate&#39; o una función equivalente!</p>
+
+<p>No cree consultas SQL dinámicas mediante la concatenación de cadenas simples.</p>
+
+<p>Escape todos los datos recibidos del cliente.</p>
+
+<p>Aplique una &#39;lista de permitidos&#39; para caracteres permitidos o una &#39;lista de denegados&#39; para caracteres no permitidos en la entrada del usuario.</p>
+
+<p>Aplique el principio de privilegio mínimo utilizando el usuario de base de datos con el menor privilegio posible.</p>
+
+<p>En particular, evite utilizar usuarios de bases de datos &#39;sa&#39; o &#39;db-owner&#39;. Esto no elimina la inyección SQL, pero minimiza su impacto.</p>
+
+<p>Otorgue el acceso mínimo a la base de datos que sea necesario para la aplicación.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				
+				  
+				 
+				
+				
+				<li id="alerts--risk-2-confidence-3">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Medio</span>, <span>Confidence</span>=<span
+							class="confidence-level">Alta</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://www.badstore.net</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-2">Cabecera Content Security Policy (CSP) no configurada</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://www.badstore.net/</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/693.html">CWE-693</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>La Política de seguridad de contenido (CSP) es una capa adicional de seguridad que ayuda a detectar y mitigar ciertos tipos de ataques, incluidos Cross Site Scripting (XSS) y ataques de inyección de datos. Estos ataques se utilizan para todo, desde el robo de datos hasta la desfiguración del sitio o la distribución de malware. CSP proporciona un conjunto de encabezados HTTP estándar que permiten a los propietarios de sitios web declarar fuentes de contenido aprobadas que los navegadores deberían poder cargar en esa página; los tipos cubiertos son JavaScript, CSS, marcos HTML, fuentes, imágenes y objetos incrustados como applets de Java, ActiveX, archivos de audio y video.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (358 bytes)</summary>
+				
+				<pre><code>GET http://www.badstore.net/ HTTP/1.1
+host: www.badstore.net
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: es-MX,es;q=0.8,en-US;q=0.5,en;q=0.3
+Connection: keep-alive
+Upgrade-Insecure-Requests: 1
+Priority: u=0, i
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (314 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Date: Sat, 22 Nov 2025 19:00:28 GMT
+Server: Apache/1.3.28 (Unix) mod_ssl/2.8.15 OpenSSL/0.9.7c
+Last-Modified: Sun, 14 May 2006 21:16:23 GMT
+ETag: &quot;14d-dff-44679e27&quot;
+Accept-Ranges: bytes
+Content-Length: 3583
+Keep-Alive: timeout=15, max=100
+Connection: Keep-Alive
+Content-Type: text/html
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (3583 bytes)</summary>
+				
+				<pre><code>&lt;HTML&gt;&lt;HEAD&gt;&lt;TITLE&gt;Welcome to BadStore.net v1.2.3s&lt;/TITLE&gt;&lt;/HEAD&gt;
+
+&lt;BODY bgColor=#ffffff leftMargin=0 topMargin=0 MARGINHEIGHT=&quot;0&quot; MARGINWIDTH=&quot;0&quot;&gt;
+
+&lt;TABLE cellSpacing=0 cellPadding=0 width=760 bgColor=#004b2c border=0&gt;
+  &lt;TBODY&gt;
+  &lt;TR&gt;
+    &lt;TD width=326 bgColor=#004b2c&gt;
+&lt;IMG height=60 alt=&quot;BadStore.net&quot; hspace=0 src=&quot;/images/BadStore.jpg&quot;
+width=350
+border=0&gt;
+  &lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;
+&lt;TABLE cellSpacing=0 cellPadding=0 width=760 border=0&gt;
+  &lt;TBODY&gt;
+  &lt;TR vAlign=top align=left&gt;
+    &lt;TD vAlign=top width=143 bgColor=#ecece0&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=143 bgColor=#004b2c border=0&gt;
+        &lt;FORM name=search onsubmit=/cgi-bin/badstore.cgi 
+        method=get&gt; 
+        &lt;TBODY&gt;
+        &lt;TR&gt;
+          &lt;TD vAlign=top width=143 colSpan=3&gt;
+            &lt;TABLE cellSpacing=0 cellPadding=0 width=143 border=0&gt;
+              &lt;TBODY&gt;
+              &lt;TR bgColor=#004b2c&gt;
+                &lt;/TR&gt;
+              &lt;TR vAlign=center bgColor=#004b2c width=&quot;138&quot;&gt;
+                &lt;TD class=normal width=94 height=30&gt;&amp;nbsp;&lt;INPUT class=normal 
+                  maxLength=60 size=10 name=searchquery&gt; &lt;/TD&gt;
+		&lt;font color=yellow size=2 face=Arial&gt;&lt;Center&gt;&lt;B&gt;Quick Item Search&lt;/B&gt;&lt;/Center&gt;&lt;/font&gt;
+                &lt;TD width=44&gt;
+                  &lt;BR&gt;&lt;INPUT type=hidden value=&#39;search&#39; name=&#39;action&#39;&gt; 
+                  &lt;INPUT 
+                  onclick=&quot;Go Search&quot; type=image height=25 alt=&quot;Go Search&quot; 
+                  width=44 
+                  src=&quot;/images/index.gif&quot; 
+                  border=0&gt;&lt;/A&gt;&lt;/TD&gt;&lt;/TR&gt;
+              &lt;TR bgColor=#004b2c&gt;
+                &lt;/TR&gt;
+              &lt;TR&gt;
+                &lt;TD colSpan=2&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/FORM&gt;&lt;/TABLE&gt;&lt;/TD&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#ecece0&gt;
+          
+          &lt;TD class=normal width=135&gt;&lt;BR&gt; 
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi&quot;&gt;Home &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=whatsnew&quot;&gt;What&#39;s New &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=guestbook&quot;&gt;Sign Our Guestbook &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=viewprevious&quot;&gt;View Previous Orders &lt;BR&gt;&lt;/A&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=aboutus&quot;&gt;About Us &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=myaccount&quot;&gt;My Account&lt;/A&gt;&lt;BR&gt;&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=loginregister&quot;&gt;Login / Register&lt;/A&gt;&lt;BR&gt;
+		&lt;Center&gt;&lt;P&gt;&lt;HR&gt;&lt;B&gt;- Suppliers Only -&lt;/B&gt;&lt;P&gt;&lt;/Center&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=supplierlogin&quot;&gt;Supplier
+Login&lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;&lt;HR&gt;
+            &lt;Center&gt;&lt;B&gt;&lt;i&gt;- Reference -&lt;/i&gt;&lt;/B&gt;&lt;/Center&gt;&lt;p&gt;
+		&lt;A HREF=&quot;/BadStore_net_v1_2_Manual.pdf&quot;&gt;&lt;FONT SIZE=-2&gt;&lt;i&gt;BadStore.net Manual
+v1.2&lt;/i&gt;&lt;/FONT&gt;&lt;/A&gt;&lt;BR&gt;
+		&lt;A HREF=&quot;/scanbot/scanbot.html&quot;&gt;&lt;/A&gt;
+		&lt;P&gt;
+		&lt;HR&gt;
+		&lt;/TD&gt;&lt;/TR&gt;
+
+&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;/TD&gt;
+    &lt;TD width=1 bgColor=#ecece0&gt; 
+      &lt;/TD&gt;
+    &lt;TD width=615&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=614 border=0&gt;
+        &lt;TBODY&gt;
+        &lt;TR&gt;
+          &lt;TD bgColor=#333333&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=614 border=0&gt;
+        &lt;TBODY&gt;
+        &lt;TR bgColor=#ecece0&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#ecece0&gt;
+          &lt;TD class=normal width=550 height=20&gt;&amp;nbsp;
+            &lt;/TD&gt;
+          &lt;TD class=normal width=120&gt;&lt;IMG SRC=&quot;/images/cart.jpg&quot;&gt;&lt;A
+HREF=&quot;/cgi-bin/badstore.cgi?action=cartview&quot;&gt;View Cart&lt;/A&gt;&lt;/TD&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#333333&gt;
+          &lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;FONT FACE=&#39;Arial&#39;&gt;
+
+&lt;center&gt;&lt;H1&gt;Welcome to BadStore.net!&lt;/H1&gt;&lt;HR&gt;&lt;P&gt;&lt;IMG BORDER=&quot;0&quot; SRC=&quot;/images/store1.jpg&quot;&gt;&lt;/center&gt;&lt;P&gt;&lt;HR&gt;&lt;P&gt;&lt;BR&gt;&lt;Center&gt;&lt;FONT SIZE=2, FACE=&#39;Times&#39;&gt;BadStore v1.2.3s - Copyright &amp;#169; 2004-2006&lt;/Center&gt;
+&lt;/BODY&gt;&lt;/HTML&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Asegúrese de que su servidor web, servidor de aplicaciones, balanceador de carga, etc. esté configurado para establecer la cabecera Content-Security-Policy.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				<li id="alerts--risk-2-confidence-2">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Medio</span>, <span>Confidence</span>=<span
+							class="confidence-level">Media</span> <span>(2)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://www.badstore.net</span> <span>(2)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-3">Directory Browsing (Exploración de directorios)</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://www.badstore.net/DoingBusiness/</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/A01_2021-Broken_Access_Control/">OWASP_2021_A01</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_API = </span>
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_QA_FULL = </span>
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/548.html">CWE-548</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_CICD = </span>
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html">OWASP_2017_A05</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>Es posible ver el listado de directorios. El listado de directorios puede revelar scripts ocultos, archivos incluidos, archivos de respaldo de código fuente, etc., los cuales pueden ser accedidos para leer información sensible.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (302 bytes)</summary>
+				
+				<pre><code>GET http://www.badstore.net/DoingBusiness/ HTTP/1.1
+host: www.badstore.net
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+referer: http://www.badstore.net/cgi-bin/badstore.cgi
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (162 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Date: Sat, 22 Nov 2025 19:05:45 GMT
+Server: Apache/1.3.28 (Unix) mod_ssl/2.8.15 OpenSSL/0.9.7c
+Content-Type: text/html
+content-length: 671
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (671 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 3.2 Final//EN&quot;&gt;
+&lt;HTML&gt;
+ &lt;HEAD&gt;
+  &lt;TITLE&gt;Index of /DoingBusiness&lt;/TITLE&gt;
+ &lt;/HEAD&gt;
+ &lt;BODY&gt;
+&lt;H1&gt;Index of /DoingBusiness&lt;/H1&gt;
+&lt;PRE&gt;&lt;IMG SRC=&quot;/icons/blank.gif&quot; ALT=&quot;     &quot;&gt; &lt;A HREF=&quot;?N=D&quot;&gt;Name&lt;/A&gt;                    &lt;A HREF=&quot;?M=A&quot;&gt;Last modified&lt;/A&gt;       &lt;A HREF=&quot;?S=A&quot;&gt;Size&lt;/A&gt;  &lt;A HREF=&quot;?D=A&quot;&gt;Description&lt;/A&gt;
+&lt;HR&gt;
+&lt;IMG SRC=&quot;/icons/back.gif&quot; ALT=&quot;[DIR]&quot;&gt; &lt;A HREF=&quot;/&quot;&gt;Parent Directory&lt;/A&gt;        22-Nov-2025 18:19      -  
+&lt;IMG SRC=&quot;/icons/unknown.gif&quot; ALT=&quot;[   ]&quot;&gt; &lt;A HREF=&quot;contract.doc&quot;&gt;contract.doc&lt;/A&gt;            14-May-2006 16:46    41k  
+&lt;/PRE&gt;&lt;HR&gt;
+&lt;ADDRESS&gt;Apache/1.3.28 Server at 192.168.56.110 Port 80&lt;/ADDRESS&gt;
+&lt;/BODY&gt;&lt;/HTML&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Attack</th>
+		<td><pre><code>http://www.badstore.net/DoingBusiness/</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>Parent Directory</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Desactiva la exploración de directorios. Si necesitas tenerlo activado, asegúrate de que los archivos listados no conlleven riesgos.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-4">Falta de cabecera Anti-Clickjacking</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://www.badstore.net/</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/1021.html">CWE-1021</a></span> 
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/11-Client-side_Testing/09-Testing_for_Clickjacking">WSTG-v42-CLNT-09</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>La respuesta no protege contra ataques de &quot;ClickJacking&quot;. Debes incluir Content-Security-Policy con la directiva &quot;frame-ancestors&quot; o X-Frame-Options.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (358 bytes)</summary>
+				
+				<pre><code>GET http://www.badstore.net/ HTTP/1.1
+host: www.badstore.net
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: es-MX,es;q=0.8,en-US;q=0.5,en;q=0.3
+Connection: keep-alive
+Upgrade-Insecure-Requests: 1
+Priority: u=0, i
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (314 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Date: Sat, 22 Nov 2025 19:00:28 GMT
+Server: Apache/1.3.28 (Unix) mod_ssl/2.8.15 OpenSSL/0.9.7c
+Last-Modified: Sun, 14 May 2006 21:16:23 GMT
+ETag: &quot;14d-dff-44679e27&quot;
+Accept-Ranges: bytes
+Content-Length: 3583
+Keep-Alive: timeout=15, max=100
+Connection: Keep-Alive
+Content-Type: text/html
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (3583 bytes)</summary>
+				
+				<pre><code>&lt;HTML&gt;&lt;HEAD&gt;&lt;TITLE&gt;Welcome to BadStore.net v1.2.3s&lt;/TITLE&gt;&lt;/HEAD&gt;
+
+&lt;BODY bgColor=#ffffff leftMargin=0 topMargin=0 MARGINHEIGHT=&quot;0&quot; MARGINWIDTH=&quot;0&quot;&gt;
+
+&lt;TABLE cellSpacing=0 cellPadding=0 width=760 bgColor=#004b2c border=0&gt;
+  &lt;TBODY&gt;
+  &lt;TR&gt;
+    &lt;TD width=326 bgColor=#004b2c&gt;
+&lt;IMG height=60 alt=&quot;BadStore.net&quot; hspace=0 src=&quot;/images/BadStore.jpg&quot;
+width=350
+border=0&gt;
+  &lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;
+&lt;TABLE cellSpacing=0 cellPadding=0 width=760 border=0&gt;
+  &lt;TBODY&gt;
+  &lt;TR vAlign=top align=left&gt;
+    &lt;TD vAlign=top width=143 bgColor=#ecece0&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=143 bgColor=#004b2c border=0&gt;
+        &lt;FORM name=search onsubmit=/cgi-bin/badstore.cgi 
+        method=get&gt; 
+        &lt;TBODY&gt;
+        &lt;TR&gt;
+          &lt;TD vAlign=top width=143 colSpan=3&gt;
+            &lt;TABLE cellSpacing=0 cellPadding=0 width=143 border=0&gt;
+              &lt;TBODY&gt;
+              &lt;TR bgColor=#004b2c&gt;
+                &lt;/TR&gt;
+              &lt;TR vAlign=center bgColor=#004b2c width=&quot;138&quot;&gt;
+                &lt;TD class=normal width=94 height=30&gt;&amp;nbsp;&lt;INPUT class=normal 
+                  maxLength=60 size=10 name=searchquery&gt; &lt;/TD&gt;
+		&lt;font color=yellow size=2 face=Arial&gt;&lt;Center&gt;&lt;B&gt;Quick Item Search&lt;/B&gt;&lt;/Center&gt;&lt;/font&gt;
+                &lt;TD width=44&gt;
+                  &lt;BR&gt;&lt;INPUT type=hidden value=&#39;search&#39; name=&#39;action&#39;&gt; 
+                  &lt;INPUT 
+                  onclick=&quot;Go Search&quot; type=image height=25 alt=&quot;Go Search&quot; 
+                  width=44 
+                  src=&quot;/images/index.gif&quot; 
+                  border=0&gt;&lt;/A&gt;&lt;/TD&gt;&lt;/TR&gt;
+              &lt;TR bgColor=#004b2c&gt;
+                &lt;/TR&gt;
+              &lt;TR&gt;
+                &lt;TD colSpan=2&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/FORM&gt;&lt;/TABLE&gt;&lt;/TD&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#ecece0&gt;
+          
+          &lt;TD class=normal width=135&gt;&lt;BR&gt; 
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi&quot;&gt;Home &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=whatsnew&quot;&gt;What&#39;s New &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=guestbook&quot;&gt;Sign Our Guestbook &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=viewprevious&quot;&gt;View Previous Orders &lt;BR&gt;&lt;/A&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=aboutus&quot;&gt;About Us &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=myaccount&quot;&gt;My Account&lt;/A&gt;&lt;BR&gt;&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=loginregister&quot;&gt;Login / Register&lt;/A&gt;&lt;BR&gt;
+		&lt;Center&gt;&lt;P&gt;&lt;HR&gt;&lt;B&gt;- Suppliers Only -&lt;/B&gt;&lt;P&gt;&lt;/Center&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=supplierlogin&quot;&gt;Supplier
+Login&lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;&lt;HR&gt;
+            &lt;Center&gt;&lt;B&gt;&lt;i&gt;- Reference -&lt;/i&gt;&lt;/B&gt;&lt;/Center&gt;&lt;p&gt;
+		&lt;A HREF=&quot;/BadStore_net_v1_2_Manual.pdf&quot;&gt;&lt;FONT SIZE=-2&gt;&lt;i&gt;BadStore.net Manual
+v1.2&lt;/i&gt;&lt;/FONT&gt;&lt;/A&gt;&lt;BR&gt;
+		&lt;A HREF=&quot;/scanbot/scanbot.html&quot;&gt;&lt;/A&gt;
+		&lt;P&gt;
+		&lt;HR&gt;
+		&lt;/TD&gt;&lt;/TR&gt;
+
+&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;/TD&gt;
+    &lt;TD width=1 bgColor=#ecece0&gt; 
+      &lt;/TD&gt;
+    &lt;TD width=615&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=614 border=0&gt;
+        &lt;TBODY&gt;
+        &lt;TR&gt;
+          &lt;TD bgColor=#333333&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=614 border=0&gt;
+        &lt;TBODY&gt;
+        &lt;TR bgColor=#ecece0&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#ecece0&gt;
+          &lt;TD class=normal width=550 height=20&gt;&amp;nbsp;
+            &lt;/TD&gt;
+          &lt;TD class=normal width=120&gt;&lt;IMG SRC=&quot;/images/cart.jpg&quot;&gt;&lt;A
+HREF=&quot;/cgi-bin/badstore.cgi?action=cartview&quot;&gt;View Cart&lt;/A&gt;&lt;/TD&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#333333&gt;
+          &lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;FONT FACE=&#39;Arial&#39;&gt;
+
+&lt;center&gt;&lt;H1&gt;Welcome to BadStore.net!&lt;/H1&gt;&lt;HR&gt;&lt;P&gt;&lt;IMG BORDER=&quot;0&quot; SRC=&quot;/images/store1.jpg&quot;&gt;&lt;/center&gt;&lt;P&gt;&lt;HR&gt;&lt;P&gt;&lt;BR&gt;&lt;Center&gt;&lt;FONT SIZE=2, FACE=&#39;Times&#39;&gt;BadStore v1.2.3s - Copyright &amp;#169; 2004-2006&lt;/Center&gt;
+&lt;/BODY&gt;&lt;/HTML&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>x-frame-options</code></pre></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Los navegadores web modernos admiten las cabeceras HTTP Content-Security-Policy y X-Frame-Options. Asegúrese de que una de ellas está configurada en todas las páginas web devueltas por su sitio/aplicación.</p>
+
+<p>Si espera que la página esté enmarcada solo por páginas en su servidor (por ejemplo, si forma parte de un FRAMESET), utilice SAMEORIGIN; de lo contrario, si no espera que la página esté enmarcada, utilice DENY. Alternativamente, considere implementar la directiva &quot;frame-ancestors&quot; de la Política de Seguridad de Contenidos.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				<li id="alerts--risk-2-confidence-1">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Medio</span>, <span>Confidence</span>=<span
+							class="confidence-level">Baja</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://www.badstore.net</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-1">Ausencia de Tokens Anti-CSRF</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://www.badstore.net/cgi-bin/badstore.cgi?action=loginregister</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/A01_2021-Broken_Access_Control/">OWASP_2021_A01</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/06-Session_Management_Testing/05-Testing_for_Cross_Site_Request_Forgery">WSTG-v42-SESS-05</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html">OWASP_2017_A05</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/352.html">CWE-352</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_DEV_STD = </span>
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>No se encontraron tokens Anti-CSRF en formulario de envío HTML.</p>
+
+<p>Una solicutud falsa entre sitios en un ataque que compromete y obliga a una víctima a enviar su solicitud HTTP a un destino objetivo sin su conocimiento o intención para poder realizar una acción como víctima. La causa oculta es la funcionalidad de la aplicación utilizando acciones de URL/formulario que pueden ser adivinados de forma repetible. La naturaleza del ataque es que CSRG explota la confianza que un sitio web proporciona a un usuario. Por el contrario, las cadenas de comandos de los sitios cruzados (XSS) explotan la confianza que un usuario proporciona en un sitio web. Al igual que XSS, los ataques CSRG no son de forma necesaria de sitios cruzados, pero hay la posibilidad de que si pueden serlo. La falsificación de las solicitudes ente los sitios también se conoce como CSRF, XSRG, ataques con un solo clic, montaje de sesión, diputado confundido y navegación en alta mar.</p>
+
+<p>Los ataques de CSRG son muy efectivos en varias situaciones, que incluyen:</p>
+
+<p>*La victima tiene una sesión activa en el sitio de destino.</p>
+
+<p>    *La víctima se autoriza por medio de la autenticación HTTP en el sitio de destino.</p>
+
+<p>    *La víctima se encuentra en la misma red local que el sitio de destino.</p>
+
+<p>CSRF se ha utilizado especialmente para poder realizar una acción contra un sitio objetivo utilizando los privilegios de la víctima, pero se han revelado técnicas recientes para difundir información al obtener el acceso a la respuesta. El riesgo de divulgación de información aumenta de forma drástica cuando el sitio de destino se encuentra vulnerable a XSS, porque XSS se puede utilizar como una plataforma para CSRF, lo que le permite al atacante que opere desde adentro de los líites de la misma política de origen.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>No se ha encontrado ningún token Anti-CSRF [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token, OWASP_CSRFTOKEN, anoncsrf, csrf_token, _csrf, _csrfSecret, __csrf_magic, CSRF, _token, _csrf_token, _csrfToken] conocido en el siguiente formulario HTML: [Form 2: &quot;email&quot; &quot;Login&quot; &quot;passwd&quot; ].</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (308 bytes)</summary>
+				
+				<pre><code>GET http://www.badstore.net/cgi-bin/badstore.cgi?action=loginregister HTTP/1.1
+host: www.badstore.net
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+referer: http://www.badstore.net
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (224 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Date: Sat, 22 Nov 2025 19:04:00 GMT
+Server: Apache/1.3.28 (Unix) mod_ssl/2.8.15 OpenSSL/0.9.7c
+Cache-Control: no-cache
+ETag: CPE1704TKS
+Pragma: no-cache
+Content-Type: text/html
+content-length: 5237
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (5237 bytes)</summary>
+				
+				<pre><code>&lt;BODY bgColor=#ffffff leftMargin=0 topMargin=0 MARGINHEIGHT=&quot;0&quot; MARGINWIDTH=&quot;0&quot;&gt;
+
+&lt;TABLE cellSpacing=0 cellPadding=0 width=760 bgColor=#004b2c border=0&gt;
+  &lt;TBODY&gt;
+  &lt;TR&gt;
+    &lt;TD width=326 bgColor=#004b2c&gt;
+&lt;IMG height=60 alt=&quot;BadStore.net&quot; hspace=0 src=&quot;/images/BadStore.jpg&quot;
+width=350
+border=0&gt;
+  &lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;
+&lt;TABLE cellSpacing=0 cellPadding=0 width=760 border=0&gt;
+  &lt;TBODY&gt;
+  &lt;TR vAlign=top align=left&gt;
+    &lt;TD vAlign=top width=143 bgColor=#ecece0&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=143 bgColor=#004b2c border=0&gt;
+        &lt;FORM name=search onsubmit=/cgi-bin/badstore.cgi 
+        method=get&gt; 
+        &lt;TBODY&gt;
+        &lt;TR&gt;
+          &lt;TD vAlign=top width=143 colSpan=3&gt;
+            &lt;TABLE cellSpacing=0 cellPadding=0 width=143 border=0&gt;
+              &lt;TBODY&gt;
+              &lt;TR bgColor=#004b2c&gt;
+                &lt;/TR&gt;
+              &lt;TR vAlign=center bgColor=#004b2c width=&quot;138&quot;&gt;
+                &lt;TD class=normal width=94 height=30&gt;&amp;nbsp;&lt;INPUT class=normal 
+                  maxLength=60 size=10 name=searchquery&gt; &lt;/TD&gt;
+		&lt;font color=yellow size=2 face=Arial&gt;&lt;Center&gt;&lt;B&gt;Quick Item Search&lt;/B&gt;&lt;/Center&gt;&lt;/font&gt;
+                &lt;TD width=44&gt;
+                  &lt;BR&gt;&lt;INPUT type=hidden value=&#39;search&#39; name=&#39;action&#39;&gt; 
+                  &lt;INPUT 
+                  onclick=&quot;Go Search&quot; type=image height=25 alt=&quot;Go Search&quot; 
+                  width=44 
+                  src=&quot;/images/index.gif&quot; 
+                  border=0&gt;&lt;/A&gt;&lt;/TD&gt;&lt;/TR&gt;
+              &lt;TR bgColor=#004b2c&gt;
+                &lt;/TR&gt;
+              &lt;TR&gt;
+                &lt;TD colSpan=2&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/FORM&gt;&lt;/TABLE&gt;&lt;/TD&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#ecece0&gt;
+          
+          &lt;TD class=normal width=135&gt;&lt;BR&gt; 
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi&quot;&gt;Home &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=whatsnew&quot;&gt;What&#39;s New &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=guestbook&quot;&gt;Sign Our Guestbook &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=viewprevious&quot;&gt;View Previous Orders &lt;BR&gt;&lt;/A&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=aboutus&quot;&gt;About Us &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=myaccount&quot;&gt;My Account&lt;/A&gt;&lt;BR&gt;&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=loginregister&quot;&gt;Login / Register&lt;/A&gt;&lt;BR&gt;
+		&lt;Center&gt;&lt;P&gt;&lt;HR&gt;&lt;B&gt;- Suppliers Only -&lt;/B&gt;&lt;P&gt;&lt;/Center&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=supplierlogin&quot;&gt;Supplier
+Login&lt;/A&gt;&lt;BR&gt;
+		&lt;A HREF=&quot;/DoingBusiness/contract.doc&quot;&gt;Supplier Contract&lt;/A&gt;&lt;BR&gt;
+		&lt;A HREF=&quot;/Procedures/UploadProc.html&quot;&gt;Supplier Procedures&lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;&lt;HR&gt;
+            &lt;Center&gt;&lt;B&gt;&lt;i&gt;- Reference -&lt;/i&gt;&lt;/B&gt;&lt;/Center&gt;&lt;p&gt;
+		&lt;A HREF=&quot;/BadStore_net_v1_2_Manual.pdf&quot;&gt;&lt;FONT SIZE=-2&gt;&lt;i&gt;BadStore.net Manual
+v1.2&lt;/i&gt;&lt;/FONT&gt;&lt;/A&gt;&lt;BR&gt;
+		&lt;A HREF=&quot;/scanbot/scanbot.html&quot;&gt;&lt;/A&gt;
+		&lt;P&gt;
+		&lt;HR&gt;
+		&lt;/TD&gt;&lt;/TR&gt;
+
+&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;/TD&gt;
+    &lt;TD width=1 bgColor=#ecece0&gt; 
+      &lt;/TD&gt;
+    &lt;TD width=615&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=614 border=0&gt;
+        &lt;TBODY&gt;
+        &lt;TR&gt;
+          &lt;TD bgColor=#333333&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=614 border=0&gt;
+        &lt;TBODY&gt;
+        &lt;TR bgColor=#ecece0&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#ecece0&gt;
+          &lt;TD class=normal width=550 height=20&gt;&amp;nbsp;
+&lt;IFRAME name=&quot;bsheader&quot; src=&quot;bsheader.cgi&quot; height=27 width=450 marginheight=0 marginwidth=0 scrolling=&quot;no&quot; noresize&gt;&lt;/IFRAME&gt;
+            &lt;/TD&gt;
+          &lt;TD class=normal width=120&gt;&lt;IMG SRC=&quot;/images/cart.jpg&quot;&gt;&lt;A
+HREF=&quot;/cgi-bin/badstore.cgi?action=cartview&quot;&gt;View Cart&lt;/A&gt;&lt;/TD&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#333333&gt;
+          &lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;FONT FACE=&#39;Arial&#39;&gt;
+&lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML//EN&quot;&gt;
+&lt;HTML&gt;&lt;HEAD&gt;&lt;TITLE&gt;BadStore.net - Register/Login&lt;/TITLE&gt;
+&lt;/HEAD&gt;&lt;BODY&gt;&lt;H2&gt;Login to Your Account or Register for a New Account&lt;/H2&gt;&lt;HR&gt;&lt;P&gt;&lt;H3&gt;Login to Your Account&lt;/H3&gt;&lt;FORM METHOD=&quot;POST&quot; ACTION=&quot;/cgi-bin/badstore.cgi?action=login&quot; ENCTYPE=&quot;application/x-www-form-urlencoded&quot;&gt;
+Email Address:  &lt;INPUT TYPE=&quot;text&quot; NAME=&quot;email&quot;  SIZE=20 MAXLENGTH=40&gt;&lt;P&gt;Password:  &lt;INPUT TYPE=&quot;password&quot; NAME=&quot;passwd&quot;  SIZE=8 8&gt;&lt;P&gt;&lt;INPUT TYPE=&quot;submit&quot; NAME=&quot;Login&quot; VALUE=&quot;Login&quot;&gt;&lt;/FORM&gt;&lt;HR&gt;&lt;P&gt;&lt;H3&gt;Register for a New Account&lt;/H3&gt;&lt;FORM METHOD=&quot;POST&quot; ACTION=&quot;/cgi-bin/badstore.cgi?action=register&quot; ENCTYPE=&quot;application/x-www-form-urlencoded&quot;&gt;
+Full Name:  &lt;INPUT TYPE=&quot;text&quot; NAME=&quot;fullname&quot;  SIZE=25 MAXLENGTH=40&gt;&lt;P&gt;Email Address:  &lt;INPUT TYPE=&quot;text&quot; NAME=&quot;email&quot;  SIZE=20 MAXLENGTH=40&gt;&lt;P&gt;Password:  &lt;INPUT TYPE=&quot;password&quot; NAME=&quot;passwd&quot;  SIZE=8 8&gt;&lt;P&gt;Password Hint - What&#39;s Your Favorite Color?:  &lt;SELECT NAME=&quot;pwdhint&quot;&gt;
+&lt;OPTION  VALUE=&quot;green&quot;&gt;green
+&lt;OPTION  VALUE=&quot;blue&quot;&gt;blue
+&lt;OPTION  VALUE=&quot;red&quot;&gt;red
+&lt;OPTION  VALUE=&quot;orange&quot;&gt;orange
+&lt;OPTION  VALUE=&quot;purple&quot;&gt;purple
+&lt;OPTION  VALUE=&quot;yellow&quot;&gt;yellow
+&lt;/SELECT&gt;
+&lt;P&gt;&lt;font face=Arial size=2&gt;&lt;i&gt;(The Password Hint is used as a security measure to help recover a forgotten password.  You will need both your email address and this hint to access your account if you forget your current password.)&lt;/i&gt;&lt;/font&gt;&lt;P&gt;&lt;INPUT TYPE=&quot;hidden&quot; NAME=&quot;role&quot; VALUE=&quot;U&quot;&gt;&lt;INPUT TYPE=&quot;submit&quot; NAME=&quot;Register&quot; VALUE=&quot;Register&quot;&gt;&lt;/FORM&gt;&lt;P&gt;&lt;HR&gt;&lt;P&gt;&lt;BR&gt;&lt;Center&gt;&lt;FONT SIZE=2, FACE=&#39;Times&#39;&gt;BadStore v1.2.3s - Copyright &amp;#169; 2004-2005&lt;/Center&gt;
+&lt;/BODY&gt;&lt;/HTML&gt;</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>&lt;FORM METHOD=&quot;POST&quot; ACTION=&quot;/cgi-bin/badstore.cgi?action=login&quot; ENCTYPE=&quot;application/x-www-form-urlencoded&quot;&gt;</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Fase: Arquitectura y Diseño</p>
+
+<p>Utilizar una biblioteca o framework verificado y confiable que evite esta vulnerabilidad o proporcione elementos que faciliten evitarla.</p>
+
+<p>Por ejemplo, utilice el paquete anti-CSRG como el CSRGuard de OWASP.</p>
+
+<p>Fase: Implementación</p>
+
+<p>Asegúrese de que su aplicación esté libre de fallas de secuencias de comandos entre sitios, ya que la mayoría de las defensas de CSRF pueden detenerse por alto por medio del uso de secuencias de comandos manejadas por el atacante.</p>
+
+<p>Fase: Arquitectura y Diseño</p>
+
+<p>Origina un nonce único para cada uno de los formularios, coloque el nonce en el formularo y confirme la independencia al obtener el formulario. Asegúrese de que el nonce no sea predecible (CWE-330).</p>
+
+<p>Usted tiene que tener en cuenta que esto puede pasar desapercibido utilizando XSS.</p>
+
+<p>Identificar las operaciones que sean especialmente peligrosas. Cuando el usuario desarrolla una operación peligrosa, envíe una solicitud de confirmación de forma separada para poder garantizar que el usuario tenga la intención de desarrollar esa operación.</p>
+
+<p>Usted tiene que tener en cuenta que esto puede pasar desapercibido utilizando XSS.</p>
+
+<p>Utilice el control de gestión de la sesión de ESAPI.</p>
+
+<p>Este control introduce un elemento para CSRF.</p>
+
+<p>No utilice el método GET para ninguna de las solicitudes que puedan desencadenar un cambio de estado.</p>
+
+<p>Fase: Implementación</p>
+
+<p>Revise que la solicitud se creó en la página esperada. Esto podría quebrar la funcionalidad auténtica, ya que los usuarios o los representantes puede ser que hayan desactivado el envío de Referer por motivos de privacidad.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				  
+				 
+				
+				
+				<li id="alerts--risk-1-confidence-3">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Bajo</span>, <span>Confidence</span>=<span
+							class="confidence-level">Alta</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://www.badstore.net</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-7">El servidor filtra información de versión a través del campo &quot;Server&quot; del encabezado de respuesta HTTP</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://www.badstore.net/</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/01-Information_Gathering/02-Fingerprint_Web_Server">WSTG-v42-INFO-02</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/497.html">CWE-497</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>El servidor web/aplicación está filtrando información de versión a través de la cabecera de respuesta HTTP &quot;Server&quot;. El acceso a dicha información puede facilitar a los atacantes la identificación de otras vulnerabilidades a las que está sujeto su servidor web/aplicación.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (358 bytes)</summary>
+				
+				<pre><code>GET http://www.badstore.net/ HTTP/1.1
+host: www.badstore.net
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: es-MX,es;q=0.8,en-US;q=0.5,en;q=0.3
+Connection: keep-alive
+Upgrade-Insecure-Requests: 1
+Priority: u=0, i
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (314 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Date: Sat, 22 Nov 2025 19:00:28 GMT
+Server: Apache/1.3.28 (Unix) mod_ssl/2.8.15 OpenSSL/0.9.7c
+Last-Modified: Sun, 14 May 2006 21:16:23 GMT
+ETag: &quot;14d-dff-44679e27&quot;
+Accept-Ranges: bytes
+Content-Length: 3583
+Keep-Alive: timeout=15, max=100
+Connection: Keep-Alive
+Content-Type: text/html
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (3583 bytes)</summary>
+				
+				<pre><code>&lt;HTML&gt;&lt;HEAD&gt;&lt;TITLE&gt;Welcome to BadStore.net v1.2.3s&lt;/TITLE&gt;&lt;/HEAD&gt;
+
+&lt;BODY bgColor=#ffffff leftMargin=0 topMargin=0 MARGINHEIGHT=&quot;0&quot; MARGINWIDTH=&quot;0&quot;&gt;
+
+&lt;TABLE cellSpacing=0 cellPadding=0 width=760 bgColor=#004b2c border=0&gt;
+  &lt;TBODY&gt;
+  &lt;TR&gt;
+    &lt;TD width=326 bgColor=#004b2c&gt;
+&lt;IMG height=60 alt=&quot;BadStore.net&quot; hspace=0 src=&quot;/images/BadStore.jpg&quot;
+width=350
+border=0&gt;
+  &lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;
+&lt;TABLE cellSpacing=0 cellPadding=0 width=760 border=0&gt;
+  &lt;TBODY&gt;
+  &lt;TR vAlign=top align=left&gt;
+    &lt;TD vAlign=top width=143 bgColor=#ecece0&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=143 bgColor=#004b2c border=0&gt;
+        &lt;FORM name=search onsubmit=/cgi-bin/badstore.cgi 
+        method=get&gt; 
+        &lt;TBODY&gt;
+        &lt;TR&gt;
+          &lt;TD vAlign=top width=143 colSpan=3&gt;
+            &lt;TABLE cellSpacing=0 cellPadding=0 width=143 border=0&gt;
+              &lt;TBODY&gt;
+              &lt;TR bgColor=#004b2c&gt;
+                &lt;/TR&gt;
+              &lt;TR vAlign=center bgColor=#004b2c width=&quot;138&quot;&gt;
+                &lt;TD class=normal width=94 height=30&gt;&amp;nbsp;&lt;INPUT class=normal 
+                  maxLength=60 size=10 name=searchquery&gt; &lt;/TD&gt;
+		&lt;font color=yellow size=2 face=Arial&gt;&lt;Center&gt;&lt;B&gt;Quick Item Search&lt;/B&gt;&lt;/Center&gt;&lt;/font&gt;
+                &lt;TD width=44&gt;
+                  &lt;BR&gt;&lt;INPUT type=hidden value=&#39;search&#39; name=&#39;action&#39;&gt; 
+                  &lt;INPUT 
+                  onclick=&quot;Go Search&quot; type=image height=25 alt=&quot;Go Search&quot; 
+                  width=44 
+                  src=&quot;/images/index.gif&quot; 
+                  border=0&gt;&lt;/A&gt;&lt;/TD&gt;&lt;/TR&gt;
+              &lt;TR bgColor=#004b2c&gt;
+                &lt;/TR&gt;
+              &lt;TR&gt;
+                &lt;TD colSpan=2&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/FORM&gt;&lt;/TABLE&gt;&lt;/TD&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#ecece0&gt;
+          
+          &lt;TD class=normal width=135&gt;&lt;BR&gt; 
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi&quot;&gt;Home &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=whatsnew&quot;&gt;What&#39;s New &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=guestbook&quot;&gt;Sign Our Guestbook &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=viewprevious&quot;&gt;View Previous Orders &lt;BR&gt;&lt;/A&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=aboutus&quot;&gt;About Us &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=myaccount&quot;&gt;My Account&lt;/A&gt;&lt;BR&gt;&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=loginregister&quot;&gt;Login / Register&lt;/A&gt;&lt;BR&gt;
+		&lt;Center&gt;&lt;P&gt;&lt;HR&gt;&lt;B&gt;- Suppliers Only -&lt;/B&gt;&lt;P&gt;&lt;/Center&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=supplierlogin&quot;&gt;Supplier
+Login&lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;&lt;HR&gt;
+            &lt;Center&gt;&lt;B&gt;&lt;i&gt;- Reference -&lt;/i&gt;&lt;/B&gt;&lt;/Center&gt;&lt;p&gt;
+		&lt;A HREF=&quot;/BadStore_net_v1_2_Manual.pdf&quot;&gt;&lt;FONT SIZE=-2&gt;&lt;i&gt;BadStore.net Manual
+v1.2&lt;/i&gt;&lt;/FONT&gt;&lt;/A&gt;&lt;BR&gt;
+		&lt;A HREF=&quot;/scanbot/scanbot.html&quot;&gt;&lt;/A&gt;
+		&lt;P&gt;
+		&lt;HR&gt;
+		&lt;/TD&gt;&lt;/TR&gt;
+
+&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;/TD&gt;
+    &lt;TD width=1 bgColor=#ecece0&gt; 
+      &lt;/TD&gt;
+    &lt;TD width=615&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=614 border=0&gt;
+        &lt;TBODY&gt;
+        &lt;TR&gt;
+          &lt;TD bgColor=#333333&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=614 border=0&gt;
+        &lt;TBODY&gt;
+        &lt;TR bgColor=#ecece0&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#ecece0&gt;
+          &lt;TD class=normal width=550 height=20&gt;&amp;nbsp;
+            &lt;/TD&gt;
+          &lt;TD class=normal width=120&gt;&lt;IMG SRC=&quot;/images/cart.jpg&quot;&gt;&lt;A
+HREF=&quot;/cgi-bin/badstore.cgi?action=cartview&quot;&gt;View Cart&lt;/A&gt;&lt;/TD&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#333333&gt;
+          &lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;FONT FACE=&#39;Arial&#39;&gt;
+
+&lt;center&gt;&lt;H1&gt;Welcome to BadStore.net!&lt;/H1&gt;&lt;HR&gt;&lt;P&gt;&lt;IMG BORDER=&quot;0&quot; SRC=&quot;/images/store1.jpg&quot;&gt;&lt;/center&gt;&lt;P&gt;&lt;HR&gt;&lt;P&gt;&lt;BR&gt;&lt;Center&gt;&lt;FONT SIZE=2, FACE=&#39;Times&#39;&gt;BadStore v1.2.3s - Copyright &amp;#169; 2004-2006&lt;/Center&gt;
+&lt;/BODY&gt;&lt;/HTML&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>Apache/1.3.28 (Unix) mod_ssl/2.8.15 OpenSSL/0.9.7c</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Asegúrese de que su servidor web, servidor de aplicaciones, balanceador de carga, etc. está configurado para suprimir la cabecera &quot;Server&quot; o proporcionar detalles genéricos.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				<li id="alerts--risk-1-confidence-2">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Bajo</span>, <span>Confidence</span>=<span
+							class="confidence-level">Media</span> <span>(4)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://www.badstore.net</span> <span>(4)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-5">Cookie Sin Flag HttpOnly</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">POST http://www.badstore.net/cgi-bin/badstore.cgi?action=register</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/1004.html">CWE-1004</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/06-Session_Management_Testing/02-Testing_for_Cookies_Attributes">WSTG-v42-SESS-02</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_DEV_STD = </span>
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>Se ha establecido una cookie sin el flag HttpOnly, lo que significa que JavaScript puede acceder a la cookie. Si un script malicioso puede ser ejecutado en esta página, entonces la cookie será accesible y puede ser transmitida a otro sitio. Si se trata de una cookie de sesión, el secuestro de sesión puede ser posible.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (415 bytes)</summary>
+				
+				<pre><code>POST http://www.badstore.net/cgi-bin/badstore.cgi?action=register HTTP/1.1
+host: www.badstore.net
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+content-type: application/x-www-form-urlencoded
+referer: http://www.badstore.net/cgi-bin/badstore.cgi?action=loginregister
+content-length: 89
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (89 bytes)</summary>
+				
+				<pre><code>fullname=ZAP&amp;email=zaproxy%40example.com&amp;passwd=ZAP&amp;pwdhint=blue&amp;role=U&amp;Register=Register</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (342 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Date: Sat, 22 Nov 2025 19:04:01 GMT
+Server: Apache/1.3.28 (Unix) mod_ssl/2.8.15 OpenSSL/0.9.7c
+Cache-Control: no-cache
+ETag: CPE1704TKS
+Pragma: no-cache
+Set-Cookie: SSOid=emFwcm94eUBleGFtcGxlLmNvbTo5MDNhOThkNzA5ZmE0NjgzYWFhYTAzNmI4NGMxMjVhNjpaQVA6%0AVQ%3D%3D%0A; path=/
+Content-Type: text/html
+content-length: 4046
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (4046 bytes)</summary>
+				
+				<pre><code>&lt;BODY bgColor=#ffffff leftMargin=0 topMargin=0 MARGINHEIGHT=&quot;0&quot; MARGINWIDTH=&quot;0&quot;&gt;
+
+&lt;TABLE cellSpacing=0 cellPadding=0 width=760 bgColor=#004b2c border=0&gt;
+  &lt;TBODY&gt;
+  &lt;TR&gt;
+    &lt;TD width=326 bgColor=#004b2c&gt;
+&lt;IMG height=60 alt=&quot;BadStore.net&quot; hspace=0 src=&quot;/images/BadStore.jpg&quot;
+width=350
+border=0&gt;
+  &lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;
+&lt;TABLE cellSpacing=0 cellPadding=0 width=760 border=0&gt;
+  &lt;TBODY&gt;
+  &lt;TR vAlign=top align=left&gt;
+    &lt;TD vAlign=top width=143 bgColor=#ecece0&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=143 bgColor=#004b2c border=0&gt;
+        &lt;FORM name=search onsubmit=/cgi-bin/badstore.cgi 
+        method=get&gt; 
+        &lt;TBODY&gt;
+        &lt;TR&gt;
+          &lt;TD vAlign=top width=143 colSpan=3&gt;
+            &lt;TABLE cellSpacing=0 cellPadding=0 width=143 border=0&gt;
+              &lt;TBODY&gt;
+              &lt;TR bgColor=#004b2c&gt;
+                &lt;/TR&gt;
+              &lt;TR vAlign=center bgColor=#004b2c width=&quot;138&quot;&gt;
+                &lt;TD class=normal width=94 height=30&gt;&amp;nbsp;&lt;INPUT class=normal 
+                  maxLength=60 size=10 name=searchquery&gt; &lt;/TD&gt;
+		&lt;font color=yellow size=2 face=Arial&gt;&lt;Center&gt;&lt;B&gt;Quick Item Search&lt;/B&gt;&lt;/Center&gt;&lt;/font&gt;
+                &lt;TD width=44&gt;
+                  &lt;BR&gt;&lt;INPUT type=hidden value=&#39;search&#39; name=&#39;action&#39;&gt; 
+                  &lt;INPUT 
+                  onclick=&quot;Go Search&quot; type=image height=25 alt=&quot;Go Search&quot; 
+                  width=44 
+                  src=&quot;/images/index.gif&quot; 
+                  border=0&gt;&lt;/A&gt;&lt;/TD&gt;&lt;/TR&gt;
+              &lt;TR bgColor=#004b2c&gt;
+                &lt;/TR&gt;
+              &lt;TR&gt;
+                &lt;TD colSpan=2&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/FORM&gt;&lt;/TABLE&gt;&lt;/TD&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#ecece0&gt;
+          
+          &lt;TD class=normal width=135&gt;&lt;BR&gt; 
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi&quot;&gt;Home &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=whatsnew&quot;&gt;What&#39;s New &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=guestbook&quot;&gt;Sign Our Guestbook &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=viewprevious&quot;&gt;View Previous Orders &lt;BR&gt;&lt;/A&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=aboutus&quot;&gt;About Us &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=myaccount&quot;&gt;My Account&lt;/A&gt;&lt;BR&gt;&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=loginregister&quot;&gt;Login / Register&lt;/A&gt;&lt;BR&gt;
+		&lt;Center&gt;&lt;P&gt;&lt;HR&gt;&lt;B&gt;- Suppliers Only -&lt;/B&gt;&lt;P&gt;&lt;/Center&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=supplierlogin&quot;&gt;Supplier
+Login&lt;/A&gt;&lt;BR&gt;
+		&lt;A HREF=&quot;/DoingBusiness/contract.doc&quot;&gt;Supplier Contract&lt;/A&gt;&lt;BR&gt;
+		&lt;A HREF=&quot;/Procedures/UploadProc.html&quot;&gt;Supplier Procedures&lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;&lt;HR&gt;
+            &lt;Center&gt;&lt;B&gt;&lt;i&gt;- Reference -&lt;/i&gt;&lt;/B&gt;&lt;/Center&gt;&lt;p&gt;
+		&lt;A HREF=&quot;/BadStore_net_v1_2_Manual.pdf&quot;&gt;&lt;FONT SIZE=-2&gt;&lt;i&gt;BadStore.net Manual
+v1.2&lt;/i&gt;&lt;/FONT&gt;&lt;/A&gt;&lt;BR&gt;
+		&lt;A HREF=&quot;/scanbot/scanbot.html&quot;&gt;&lt;/A&gt;
+		&lt;P&gt;
+		&lt;HR&gt;
+		&lt;/TD&gt;&lt;/TR&gt;
+
+&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;/TD&gt;
+    &lt;TD width=1 bgColor=#ecece0&gt; 
+      &lt;/TD&gt;
+    &lt;TD width=615&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=614 border=0&gt;
+        &lt;TBODY&gt;
+        &lt;TR&gt;
+          &lt;TD bgColor=#333333&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=614 border=0&gt;
+        &lt;TBODY&gt;
+        &lt;TR bgColor=#ecece0&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#ecece0&gt;
+          &lt;TD class=normal width=550 height=20&gt;&amp;nbsp;
+&lt;IFRAME name=&quot;bsheader&quot; src=&quot;bsheader.cgi&quot; height=27 width=450 marginheight=0 marginwidth=0 scrolling=&quot;no&quot; noresize&gt;&lt;/IFRAME&gt;
+            &lt;/TD&gt;
+          &lt;TD class=normal width=120&gt;&lt;IMG SRC=&quot;/images/cart.jpg&quot;&gt;&lt;A
+HREF=&quot;/cgi-bin/badstore.cgi?action=cartview&quot;&gt;View Cart&lt;/A&gt;&lt;/TD&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#333333&gt;
+          &lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;FONT FACE=&#39;Arial&#39;&gt;
+&lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML//EN&quot;&gt;
+&lt;HTML&gt;&lt;HEAD&gt;&lt;TITLE&gt;Welcome to BadStore.net v1.2.3s - The most insecure store on the &#39;Net!&lt;/TITLE&gt;
+&lt;/HEAD&gt;&lt;BODY&gt;&lt;center&gt;&lt;H1&gt;&lt;font color=#004b2c&gt;Welcome to BadStore.net!&lt;/font&gt;&lt;/H1&gt;&lt;HR&gt;&lt;P&gt;&lt;IMG BORDER=&quot;0&quot; SRC=&quot;/images/store1.jpg&quot;&gt;&lt;/center&gt;&lt;P&gt;&lt;HR&gt;&lt;P&gt;&lt;BR&gt;&lt;Center&gt;&lt;FONT SIZE=2, FACE=&#39;Times&#39;&gt;BadStore v1.2.3s - Copyright &amp;#169; 2004-2005&lt;/Center&gt;
+&lt;/BODY&gt;&lt;/HTML&gt;</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>SSOid</code></pre></td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>Set-Cookie: SSOid</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Asegúrese de que la flag HttpOnly está establecida para todas las cookies.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-6">Cookie sin el atributo SameSite</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">POST http://www.badstore.net/cgi-bin/badstore.cgi?action=register</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/A01_2021-Broken_Access_Control/">OWASP_2021_A01</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/06-Session_Management_Testing/02-Testing_for_Cookies_Attributes">WSTG-v42-SESS-02</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/1275.html">CWE-1275</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html">OWASP_2017_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_DEV_STD = </span>
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>Se ha establecido una cookie sin el atributo SameSite, lo que significa que la cookie puede ser enviada como resultado de una solicitud &#39;cross-site&#39;. El atributo SameSite es una medida eficaz para contrarrestar la falsificación de peticiones entre sitios, la inclusión de scripts entre sitios y los ataques de sincronización.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (415 bytes)</summary>
+				
+				<pre><code>POST http://www.badstore.net/cgi-bin/badstore.cgi?action=register HTTP/1.1
+host: www.badstore.net
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+content-type: application/x-www-form-urlencoded
+referer: http://www.badstore.net/cgi-bin/badstore.cgi?action=loginregister
+content-length: 89
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (89 bytes)</summary>
+				
+				<pre><code>fullname=ZAP&amp;email=zaproxy%40example.com&amp;passwd=ZAP&amp;pwdhint=blue&amp;role=U&amp;Register=Register</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (342 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Date: Sat, 22 Nov 2025 19:04:01 GMT
+Server: Apache/1.3.28 (Unix) mod_ssl/2.8.15 OpenSSL/0.9.7c
+Cache-Control: no-cache
+ETag: CPE1704TKS
+Pragma: no-cache
+Set-Cookie: SSOid=emFwcm94eUBleGFtcGxlLmNvbTo5MDNhOThkNzA5ZmE0NjgzYWFhYTAzNmI4NGMxMjVhNjpaQVA6%0AVQ%3D%3D%0A; path=/
+Content-Type: text/html
+content-length: 4046
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (4046 bytes)</summary>
+				
+				<pre><code>&lt;BODY bgColor=#ffffff leftMargin=0 topMargin=0 MARGINHEIGHT=&quot;0&quot; MARGINWIDTH=&quot;0&quot;&gt;
+
+&lt;TABLE cellSpacing=0 cellPadding=0 width=760 bgColor=#004b2c border=0&gt;
+  &lt;TBODY&gt;
+  &lt;TR&gt;
+    &lt;TD width=326 bgColor=#004b2c&gt;
+&lt;IMG height=60 alt=&quot;BadStore.net&quot; hspace=0 src=&quot;/images/BadStore.jpg&quot;
+width=350
+border=0&gt;
+  &lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;
+&lt;TABLE cellSpacing=0 cellPadding=0 width=760 border=0&gt;
+  &lt;TBODY&gt;
+  &lt;TR vAlign=top align=left&gt;
+    &lt;TD vAlign=top width=143 bgColor=#ecece0&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=143 bgColor=#004b2c border=0&gt;
+        &lt;FORM name=search onsubmit=/cgi-bin/badstore.cgi 
+        method=get&gt; 
+        &lt;TBODY&gt;
+        &lt;TR&gt;
+          &lt;TD vAlign=top width=143 colSpan=3&gt;
+            &lt;TABLE cellSpacing=0 cellPadding=0 width=143 border=0&gt;
+              &lt;TBODY&gt;
+              &lt;TR bgColor=#004b2c&gt;
+                &lt;/TR&gt;
+              &lt;TR vAlign=center bgColor=#004b2c width=&quot;138&quot;&gt;
+                &lt;TD class=normal width=94 height=30&gt;&amp;nbsp;&lt;INPUT class=normal 
+                  maxLength=60 size=10 name=searchquery&gt; &lt;/TD&gt;
+		&lt;font color=yellow size=2 face=Arial&gt;&lt;Center&gt;&lt;B&gt;Quick Item Search&lt;/B&gt;&lt;/Center&gt;&lt;/font&gt;
+                &lt;TD width=44&gt;
+                  &lt;BR&gt;&lt;INPUT type=hidden value=&#39;search&#39; name=&#39;action&#39;&gt; 
+                  &lt;INPUT 
+                  onclick=&quot;Go Search&quot; type=image height=25 alt=&quot;Go Search&quot; 
+                  width=44 
+                  src=&quot;/images/index.gif&quot; 
+                  border=0&gt;&lt;/A&gt;&lt;/TD&gt;&lt;/TR&gt;
+              &lt;TR bgColor=#004b2c&gt;
+                &lt;/TR&gt;
+              &lt;TR&gt;
+                &lt;TD colSpan=2&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/FORM&gt;&lt;/TABLE&gt;&lt;/TD&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#ecece0&gt;
+          
+          &lt;TD class=normal width=135&gt;&lt;BR&gt; 
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi&quot;&gt;Home &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=whatsnew&quot;&gt;What&#39;s New &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=guestbook&quot;&gt;Sign Our Guestbook &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=viewprevious&quot;&gt;View Previous Orders &lt;BR&gt;&lt;/A&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=aboutus&quot;&gt;About Us &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=myaccount&quot;&gt;My Account&lt;/A&gt;&lt;BR&gt;&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=loginregister&quot;&gt;Login / Register&lt;/A&gt;&lt;BR&gt;
+		&lt;Center&gt;&lt;P&gt;&lt;HR&gt;&lt;B&gt;- Suppliers Only -&lt;/B&gt;&lt;P&gt;&lt;/Center&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=supplierlogin&quot;&gt;Supplier
+Login&lt;/A&gt;&lt;BR&gt;
+		&lt;A HREF=&quot;/DoingBusiness/contract.doc&quot;&gt;Supplier Contract&lt;/A&gt;&lt;BR&gt;
+		&lt;A HREF=&quot;/Procedures/UploadProc.html&quot;&gt;Supplier Procedures&lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;&lt;HR&gt;
+            &lt;Center&gt;&lt;B&gt;&lt;i&gt;- Reference -&lt;/i&gt;&lt;/B&gt;&lt;/Center&gt;&lt;p&gt;
+		&lt;A HREF=&quot;/BadStore_net_v1_2_Manual.pdf&quot;&gt;&lt;FONT SIZE=-2&gt;&lt;i&gt;BadStore.net Manual
+v1.2&lt;/i&gt;&lt;/FONT&gt;&lt;/A&gt;&lt;BR&gt;
+		&lt;A HREF=&quot;/scanbot/scanbot.html&quot;&gt;&lt;/A&gt;
+		&lt;P&gt;
+		&lt;HR&gt;
+		&lt;/TD&gt;&lt;/TR&gt;
+
+&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;/TD&gt;
+    &lt;TD width=1 bgColor=#ecece0&gt; 
+      &lt;/TD&gt;
+    &lt;TD width=615&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=614 border=0&gt;
+        &lt;TBODY&gt;
+        &lt;TR&gt;
+          &lt;TD bgColor=#333333&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=614 border=0&gt;
+        &lt;TBODY&gt;
+        &lt;TR bgColor=#ecece0&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#ecece0&gt;
+          &lt;TD class=normal width=550 height=20&gt;&amp;nbsp;
+&lt;IFRAME name=&quot;bsheader&quot; src=&quot;bsheader.cgi&quot; height=27 width=450 marginheight=0 marginwidth=0 scrolling=&quot;no&quot; noresize&gt;&lt;/IFRAME&gt;
+            &lt;/TD&gt;
+          &lt;TD class=normal width=120&gt;&lt;IMG SRC=&quot;/images/cart.jpg&quot;&gt;&lt;A
+HREF=&quot;/cgi-bin/badstore.cgi?action=cartview&quot;&gt;View Cart&lt;/A&gt;&lt;/TD&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#333333&gt;
+          &lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;FONT FACE=&#39;Arial&#39;&gt;
+&lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML//EN&quot;&gt;
+&lt;HTML&gt;&lt;HEAD&gt;&lt;TITLE&gt;Welcome to BadStore.net v1.2.3s - The most insecure store on the &#39;Net!&lt;/TITLE&gt;
+&lt;/HEAD&gt;&lt;BODY&gt;&lt;center&gt;&lt;H1&gt;&lt;font color=#004b2c&gt;Welcome to BadStore.net!&lt;/font&gt;&lt;/H1&gt;&lt;HR&gt;&lt;P&gt;&lt;IMG BORDER=&quot;0&quot; SRC=&quot;/images/store1.jpg&quot;&gt;&lt;/center&gt;&lt;P&gt;&lt;HR&gt;&lt;P&gt;&lt;BR&gt;&lt;Center&gt;&lt;FONT SIZE=2, FACE=&#39;Times&#39;&gt;BadStore v1.2.3s - Copyright &amp;#169; 2004-2005&lt;/Center&gt;
+&lt;/BODY&gt;&lt;/HTML&gt;</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>SSOid</code></pre></td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>Set-Cookie: SSOid</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Asegúrese que el atributo SameSite está establecido como &#39;lax&#39; o idealmente &#39;strict&#39; para todas las cookies.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-8">Falta encabezado X-Content-Type-Options</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://www.badstore.net/</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/693.html">CWE-693</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>La cabecera Anti-MIME-Sniffing X-Content-Type-Options no se ha establecido en &#39;nosniff&#39;. Esto permite que las versiones anteriores de Internet Explorer y Chrome realicen MIME-sniffing en el cuerpo de la respuesta, lo que puede provocar que el cuerpo dé la respuesta se interprete y se muestre como un tipo de contenido distinto del tipo de contenido declarado. Las versiones actuales (principios de 2014) y heredadas de Firefox utilizarán el tipo de contenido declarado (si se establece uno), en lugar de realizar MIME-sniffing.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>Este problema aún se aplica a las páginas de tipo error (401, 403, 500, etc.), ya que esas páginas a menudo se ven afectadas por problemas de inyección, en cuyo caso aún existe la preocupación de que los navegadores husmeen las páginas lejos de su tipo de contenido real.</p>
+
+<p>En el umbral «Alto» esta regla de análisis no alertará sobre respuestas de error del cliente o servidor.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (358 bytes)</summary>
+				
+				<pre><code>GET http://www.badstore.net/ HTTP/1.1
+host: www.badstore.net
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: es-MX,es;q=0.8,en-US;q=0.5,en;q=0.3
+Connection: keep-alive
+Upgrade-Insecure-Requests: 1
+Priority: u=0, i
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (314 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Date: Sat, 22 Nov 2025 19:00:28 GMT
+Server: Apache/1.3.28 (Unix) mod_ssl/2.8.15 OpenSSL/0.9.7c
+Last-Modified: Sun, 14 May 2006 21:16:23 GMT
+ETag: &quot;14d-dff-44679e27&quot;
+Accept-Ranges: bytes
+Content-Length: 3583
+Keep-Alive: timeout=15, max=100
+Connection: Keep-Alive
+Content-Type: text/html
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (3583 bytes)</summary>
+				
+				<pre><code>&lt;HTML&gt;&lt;HEAD&gt;&lt;TITLE&gt;Welcome to BadStore.net v1.2.3s&lt;/TITLE&gt;&lt;/HEAD&gt;
+
+&lt;BODY bgColor=#ffffff leftMargin=0 topMargin=0 MARGINHEIGHT=&quot;0&quot; MARGINWIDTH=&quot;0&quot;&gt;
+
+&lt;TABLE cellSpacing=0 cellPadding=0 width=760 bgColor=#004b2c border=0&gt;
+  &lt;TBODY&gt;
+  &lt;TR&gt;
+    &lt;TD width=326 bgColor=#004b2c&gt;
+&lt;IMG height=60 alt=&quot;BadStore.net&quot; hspace=0 src=&quot;/images/BadStore.jpg&quot;
+width=350
+border=0&gt;
+  &lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;
+&lt;TABLE cellSpacing=0 cellPadding=0 width=760 border=0&gt;
+  &lt;TBODY&gt;
+  &lt;TR vAlign=top align=left&gt;
+    &lt;TD vAlign=top width=143 bgColor=#ecece0&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=143 bgColor=#004b2c border=0&gt;
+        &lt;FORM name=search onsubmit=/cgi-bin/badstore.cgi 
+        method=get&gt; 
+        &lt;TBODY&gt;
+        &lt;TR&gt;
+          &lt;TD vAlign=top width=143 colSpan=3&gt;
+            &lt;TABLE cellSpacing=0 cellPadding=0 width=143 border=0&gt;
+              &lt;TBODY&gt;
+              &lt;TR bgColor=#004b2c&gt;
+                &lt;/TR&gt;
+              &lt;TR vAlign=center bgColor=#004b2c width=&quot;138&quot;&gt;
+                &lt;TD class=normal width=94 height=30&gt;&amp;nbsp;&lt;INPUT class=normal 
+                  maxLength=60 size=10 name=searchquery&gt; &lt;/TD&gt;
+		&lt;font color=yellow size=2 face=Arial&gt;&lt;Center&gt;&lt;B&gt;Quick Item Search&lt;/B&gt;&lt;/Center&gt;&lt;/font&gt;
+                &lt;TD width=44&gt;
+                  &lt;BR&gt;&lt;INPUT type=hidden value=&#39;search&#39; name=&#39;action&#39;&gt; 
+                  &lt;INPUT 
+                  onclick=&quot;Go Search&quot; type=image height=25 alt=&quot;Go Search&quot; 
+                  width=44 
+                  src=&quot;/images/index.gif&quot; 
+                  border=0&gt;&lt;/A&gt;&lt;/TD&gt;&lt;/TR&gt;
+              &lt;TR bgColor=#004b2c&gt;
+                &lt;/TR&gt;
+              &lt;TR&gt;
+                &lt;TD colSpan=2&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/FORM&gt;&lt;/TABLE&gt;&lt;/TD&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#ecece0&gt;
+          
+          &lt;TD class=normal width=135&gt;&lt;BR&gt; 
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi&quot;&gt;Home &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=whatsnew&quot;&gt;What&#39;s New &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=guestbook&quot;&gt;Sign Our Guestbook &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=viewprevious&quot;&gt;View Previous Orders &lt;BR&gt;&lt;/A&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=aboutus&quot;&gt;About Us &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=myaccount&quot;&gt;My Account&lt;/A&gt;&lt;BR&gt;&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=loginregister&quot;&gt;Login / Register&lt;/A&gt;&lt;BR&gt;
+		&lt;Center&gt;&lt;P&gt;&lt;HR&gt;&lt;B&gt;- Suppliers Only -&lt;/B&gt;&lt;P&gt;&lt;/Center&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=supplierlogin&quot;&gt;Supplier
+Login&lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;&lt;HR&gt;
+            &lt;Center&gt;&lt;B&gt;&lt;i&gt;- Reference -&lt;/i&gt;&lt;/B&gt;&lt;/Center&gt;&lt;p&gt;
+		&lt;A HREF=&quot;/BadStore_net_v1_2_Manual.pdf&quot;&gt;&lt;FONT SIZE=-2&gt;&lt;i&gt;BadStore.net Manual
+v1.2&lt;/i&gt;&lt;/FONT&gt;&lt;/A&gt;&lt;BR&gt;
+		&lt;A HREF=&quot;/scanbot/scanbot.html&quot;&gt;&lt;/A&gt;
+		&lt;P&gt;
+		&lt;HR&gt;
+		&lt;/TD&gt;&lt;/TR&gt;
+
+&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;/TD&gt;
+    &lt;TD width=1 bgColor=#ecece0&gt; 
+      &lt;/TD&gt;
+    &lt;TD width=615&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=614 border=0&gt;
+        &lt;TBODY&gt;
+        &lt;TR&gt;
+          &lt;TD bgColor=#333333&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=614 border=0&gt;
+        &lt;TBODY&gt;
+        &lt;TR bgColor=#ecece0&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#ecece0&gt;
+          &lt;TD class=normal width=550 height=20&gt;&amp;nbsp;
+            &lt;/TD&gt;
+          &lt;TD class=normal width=120&gt;&lt;IMG SRC=&quot;/images/cart.jpg&quot;&gt;&lt;A
+HREF=&quot;/cgi-bin/badstore.cgi?action=cartview&quot;&gt;View Cart&lt;/A&gt;&lt;/TD&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#333333&gt;
+          &lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;FONT FACE=&#39;Arial&#39;&gt;
+
+&lt;center&gt;&lt;H1&gt;Welcome to BadStore.net!&lt;/H1&gt;&lt;HR&gt;&lt;P&gt;&lt;IMG BORDER=&quot;0&quot; SRC=&quot;/images/store1.jpg&quot;&gt;&lt;/center&gt;&lt;P&gt;&lt;HR&gt;&lt;P&gt;&lt;BR&gt;&lt;Center&gt;&lt;FONT SIZE=2, FACE=&#39;Times&#39;&gt;BadStore v1.2.3s - Copyright &amp;#169; 2004-2006&lt;/Center&gt;
+&lt;/BODY&gt;&lt;/HTML&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>x-content-type-options</code></pre></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Asegúrese de que la aplicación/servidor web establece el encabezado Content-Type adecuadamente, y que establece el encabezado X-Content-Type-Options a &#39;nosniff&#39; para todas las páginas web.</p>
+
+<p>Si es posible, asegúrese de que el usuario final utiliza un navegador web moderno y compatible con los estándares que no realiza MIME-sniffing en absoluto, o que puede ser dirigido por la aplicación web/servidor web para que no realice MIME-sniffing.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-9">Revelación de IP privada</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://www.badstore.net/images</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/A01_2021-Broken_Access_Control/">OWASP_2021_A01</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A3_2017-Sensitive_Data_Exposure.html">OWASP_2017_A03</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/497.html">CWE-497</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>Se ha encontrado una IP privada (como 10.x.x.x, 172.x.x.x, 192.168.x.x) o un nombre de host privado de Amazon EC2 (por ejemplo, ip-10-0-56-78) en el cuerpo de la respuesta HTTP. Esta información podría ser útil para futuros ataques dirigidos a sistemas internos.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>192.168.56.110</p>
+
+<p>192.168.56.110</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (239 bytes)</summary>
+				
+				<pre><code>GET http://www.badstore.net/images HTTP/1.1
+host: www.badstore.net
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (238 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 301 Moved Permanently
+Date: Sat, 22 Nov 2025 19:04:00 GMT
+Server: Apache/1.3.28 (Unix) mod_ssl/2.8.15 OpenSSL/0.9.7c
+Location: http://192.168.56.110/images/
+Content-Type: text/html; charset=iso-8859-1
+content-length: 304
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (304 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML 2.0//EN&quot;&gt;
+&lt;HTML&gt;&lt;HEAD&gt;
+&lt;TITLE&gt;301 Moved Permanently&lt;/TITLE&gt;
+&lt;/HEAD&gt;&lt;BODY&gt;
+&lt;H1&gt;Moved Permanently&lt;/H1&gt;
+The document has moved &lt;A HREF=&quot;http://192.168.56.110/images/&quot;&gt;here&lt;/A&gt;.&lt;P&gt;
+&lt;HR&gt;
+&lt;ADDRESS&gt;Apache/1.3.28 Server at 192.168.56.110 Port 80&lt;/ADDRESS&gt;
+&lt;/BODY&gt;&lt;/HTML&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>192.168.56.110</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Eliminar la dirección IP privada del cuerpo de la respuesta HTTP. Para los comentarios, utilice comentarios JSP/ASP/PHP en lugar de comentarios HTML/JavaScript que pueden ser vistos por los navegadores de los clientes.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				
+				  
+				 
+				
+				
+				<li id="alerts--risk-0-confidence-3">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Informativo</span>, <span>Confidence</span>=<span
+							class="confidence-level">Alta</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://www.badstore.net</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-12">Petición de Autenticación Identificada</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">POST http://www.badstore.net/cgi-bin/badstore.cgi?action=login</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>La petición en cuestión se ha identificado como una petición de autenticación. El campo &quot;Otra información&quot; contiene un conjunto de líneas key=vvalue que identifican cualquier campo relevante. Si la solicitud está en un contexto que tiene un método de autenticación configurado como &quot;Detección automática&quot;, esta regla cambiará la autenticación para que coincida con la petición identificada.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>userParam=email</p>
+
+<p>userValue=zaproxy@example.com</p>
+
+<p>passwordParam=passwd</p>
+
+<p>referer=http://www.badstore.net/cgi-bin/badstore.cgi?action=loginregister</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (412 bytes)</summary>
+				
+				<pre><code>POST http://www.badstore.net/cgi-bin/badstore.cgi?action=login HTTP/1.1
+host: www.badstore.net
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+content-type: application/x-www-form-urlencoded
+referer: http://www.badstore.net/cgi-bin/badstore.cgi?action=loginregister
+content-length: 50
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (50 bytes)</summary>
+				
+				<pre><code>email=zaproxy%40example.com&amp;passwd=ZAP&amp;Login=Login</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (224 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Date: Sat, 22 Nov 2025 19:04:01 GMT
+Server: Apache/1.3.28 (Unix) mod_ssl/2.8.15 OpenSSL/0.9.7c
+Cache-Control: no-cache
+ETag: CPE1704TKS
+Pragma: no-cache
+Content-Type: text/html
+content-length: 3958
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (3958 bytes)</summary>
+				
+				<pre><code>&lt;BODY bgColor=#ffffff leftMargin=0 topMargin=0 MARGINHEIGHT=&quot;0&quot; MARGINWIDTH=&quot;0&quot;&gt;
+
+&lt;TABLE cellSpacing=0 cellPadding=0 width=760 bgColor=#004b2c border=0&gt;
+  &lt;TBODY&gt;
+  &lt;TR&gt;
+    &lt;TD width=326 bgColor=#004b2c&gt;
+&lt;IMG height=60 alt=&quot;BadStore.net&quot; hspace=0 src=&quot;/images/BadStore.jpg&quot;
+width=350
+border=0&gt;
+  &lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;
+&lt;TABLE cellSpacing=0 cellPadding=0 width=760 border=0&gt;
+  &lt;TBODY&gt;
+  &lt;TR vAlign=top align=left&gt;
+    &lt;TD vAlign=top width=143 bgColor=#ecece0&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=143 bgColor=#004b2c border=0&gt;
+        &lt;FORM name=search onsubmit=/cgi-bin/badstore.cgi 
+        method=get&gt; 
+        &lt;TBODY&gt;
+        &lt;TR&gt;
+          &lt;TD vAlign=top width=143 colSpan=3&gt;
+            &lt;TABLE cellSpacing=0 cellPadding=0 width=143 border=0&gt;
+              &lt;TBODY&gt;
+              &lt;TR bgColor=#004b2c&gt;
+                &lt;/TR&gt;
+              &lt;TR vAlign=center bgColor=#004b2c width=&quot;138&quot;&gt;
+                &lt;TD class=normal width=94 height=30&gt;&amp;nbsp;&lt;INPUT class=normal 
+                  maxLength=60 size=10 name=searchquery&gt; &lt;/TD&gt;
+		&lt;font color=yellow size=2 face=Arial&gt;&lt;Center&gt;&lt;B&gt;Quick Item Search&lt;/B&gt;&lt;/Center&gt;&lt;/font&gt;
+                &lt;TD width=44&gt;
+                  &lt;BR&gt;&lt;INPUT type=hidden value=&#39;search&#39; name=&#39;action&#39;&gt; 
+                  &lt;INPUT 
+                  onclick=&quot;Go Search&quot; type=image height=25 alt=&quot;Go Search&quot; 
+                  width=44 
+                  src=&quot;/images/index.gif&quot; 
+                  border=0&gt;&lt;/A&gt;&lt;/TD&gt;&lt;/TR&gt;
+              &lt;TR bgColor=#004b2c&gt;
+                &lt;/TR&gt;
+              &lt;TR&gt;
+                &lt;TD colSpan=2&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/FORM&gt;&lt;/TABLE&gt;&lt;/TD&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#ecece0&gt;
+          
+          &lt;TD class=normal width=135&gt;&lt;BR&gt; 
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi&quot;&gt;Home &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=whatsnew&quot;&gt;What&#39;s New &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=guestbook&quot;&gt;Sign Our Guestbook &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=viewprevious&quot;&gt;View Previous Orders &lt;BR&gt;&lt;/A&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=aboutus&quot;&gt;About Us &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=myaccount&quot;&gt;My Account&lt;/A&gt;&lt;BR&gt;&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=loginregister&quot;&gt;Login / Register&lt;/A&gt;&lt;BR&gt;
+		&lt;Center&gt;&lt;P&gt;&lt;HR&gt;&lt;B&gt;- Suppliers Only -&lt;/B&gt;&lt;P&gt;&lt;/Center&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=supplierlogin&quot;&gt;Supplier
+Login&lt;/A&gt;&lt;BR&gt;
+		&lt;A HREF=&quot;/DoingBusiness/contract.doc&quot;&gt;Supplier Contract&lt;/A&gt;&lt;BR&gt;
+		&lt;A HREF=&quot;/Procedures/UploadProc.html&quot;&gt;Supplier Procedures&lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;&lt;HR&gt;
+            &lt;Center&gt;&lt;B&gt;&lt;i&gt;- Reference -&lt;/i&gt;&lt;/B&gt;&lt;/Center&gt;&lt;p&gt;
+		&lt;A HREF=&quot;/BadStore_net_v1_2_Manual.pdf&quot;&gt;&lt;FONT SIZE=-2&gt;&lt;i&gt;BadStore.net Manual
+v1.2&lt;/i&gt;&lt;/FONT&gt;&lt;/A&gt;&lt;BR&gt;
+		&lt;A HREF=&quot;/scanbot/scanbot.html&quot;&gt;&lt;/A&gt;
+		&lt;P&gt;
+		&lt;HR&gt;
+		&lt;/TD&gt;&lt;/TR&gt;
+
+&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;/TD&gt;
+    &lt;TD width=1 bgColor=#ecece0&gt; 
+      &lt;/TD&gt;
+    &lt;TD width=615&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=614 border=0&gt;
+        &lt;TBODY&gt;
+        &lt;TR&gt;
+          &lt;TD bgColor=#333333&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=614 border=0&gt;
+        &lt;TBODY&gt;
+        &lt;TR bgColor=#ecece0&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#ecece0&gt;
+          &lt;TD class=normal width=550 height=20&gt;&amp;nbsp;
+&lt;IFRAME name=&quot;bsheader&quot; src=&quot;bsheader.cgi&quot; height=27 width=450 marginheight=0 marginwidth=0 scrolling=&quot;no&quot; noresize&gt;&lt;/IFRAME&gt;
+            &lt;/TD&gt;
+          &lt;TD class=normal width=120&gt;&lt;IMG SRC=&quot;/images/cart.jpg&quot;&gt;&lt;A
+HREF=&quot;/cgi-bin/badstore.cgi?action=cartview&quot;&gt;View Cart&lt;/A&gt;&lt;/TD&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#333333&gt;
+          &lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;FONT FACE=&#39;Arial&#39;&gt;
+&lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML//EN&quot;&gt;
+&lt;HTML&gt;&lt;HEAD&gt;&lt;TITLE&gt;BadStore.net - Login Error&lt;/TITLE&gt;
+&lt;/HEAD&gt;&lt;BODY&gt;&lt;H2&gt;UserID and Password not found!&lt;/H2&gt;Use your browser&#39;s Back button and try again.&lt;HR&gt;&lt;P&gt;&lt;BR&gt;&lt;Center&gt;&lt;FONT SIZE=2, FACE=&#39;Times&#39;&gt;BadStore v1.2.3s - Copyright &amp;#169; 2004-2005&lt;/Center&gt;
+&lt;/BODY&gt;&lt;/HTML&gt;</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>email</code></pre></td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>passwd</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Se trata de una alerta informativa y no de una vulnerabilidad, por lo que no hay nada que corregir.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				<li id="alerts--risk-0-confidence-2">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Informativo</span>, <span>Confidence</span>=<span
+							class="confidence-level">Media</span> <span>(2)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://www.badstore.net</span> <span>(2)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-10">Aplicación Web Moderna</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://www.badstore.net/scanbot/scanbot.html</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_DEV_STD = </span>
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>La aplicación parece ser una aplicación web moderna. Si necesita explorarla automáticamente, el Ajax Spider puede ser más eficaz que el estándar.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>No se han encontrado enlaces aunque sí scripts, lo que indica que se trata de una aplicación web moderna.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (287 bytes)</summary>
+				
+				<pre><code>GET http://www.badstore.net/scanbot/scanbot.html HTTP/1.1
+host: www.badstore.net
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+referer: http://www.badstore.net
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (256 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Date: Sat, 22 Nov 2025 19:04:00 GMT
+Server: Apache/1.3.28 (Unix) mod_ssl/2.8.15 OpenSSL/0.9.7c
+Last-Modified: Wed, 15 Dec 2004 14:39:02 GMT
+ETag: &quot;151-12e-41c04c86&quot;
+Accept-Ranges: bytes
+Content-Length: 302
+Content-Type: text/html
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (302 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0 Transitional//EN&quot;&gt;
+&lt;HTML&gt;&lt;HEAD&gt;&lt;/HEAD&gt;&lt;BODY&gt;
+&lt;SCRIPT language=&quot;javascript&quot;&gt;
+&lt;!-- Begin
+function redirect() {
+var destination = &#39;http://www.badstore.net/scanbot/deth2botz.html&#39;;
+window.location = destination;
+}
+redirect();
+// End --&gt;
+&lt;/SCRIPT&gt;
+&lt;/BODY&gt;&lt;/HTML&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>&lt;SCRIPT language=&quot;javascript&quot;&gt;
+&lt;!-- Begin
+function redirect() {
+var destination = &#39;http://www.badstore.net/scanbot/deth2botz.html&#39;;
+window.location = destination;
+}
+redirect();
+// End --&gt;
+&lt;/SCRIPT&gt;</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Se trata de una alerta informativa, por lo que no es necesario realizar ningún cambio.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-13">Respuesta de Gestión de Sesión Identificada</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">POST http://www.badstore.net/cgi-bin/badstore.cgi?action=register</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>Se ha identificado que la respuesta dada contiene un token de gestión de sesión. El campo &#39;Other Info&#39; contiene un conjunto de tokens de cabecera que pueden utilizarse en el método Header Based Session Management (gestión de sesión basado en cabecera). Si la petición se encuentra en un contexto que tiene un método Session Management establecido en &quot;Auto-Detect&quot;, esta regla cambiará la gestión de sesión para utilizar los tokens identificados.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>cookie:SSOid</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (415 bytes)</summary>
+				
+				<pre><code>POST http://www.badstore.net/cgi-bin/badstore.cgi?action=register HTTP/1.1
+host: www.badstore.net
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+content-type: application/x-www-form-urlencoded
+referer: http://www.badstore.net/cgi-bin/badstore.cgi?action=loginregister
+content-length: 89
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (89 bytes)</summary>
+				
+				<pre><code>fullname=ZAP&amp;email=zaproxy%40example.com&amp;passwd=ZAP&amp;pwdhint=blue&amp;role=U&amp;Register=Register</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (342 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Date: Sat, 22 Nov 2025 19:04:01 GMT
+Server: Apache/1.3.28 (Unix) mod_ssl/2.8.15 OpenSSL/0.9.7c
+Cache-Control: no-cache
+ETag: CPE1704TKS
+Pragma: no-cache
+Set-Cookie: SSOid=emFwcm94eUBleGFtcGxlLmNvbTo5MDNhOThkNzA5ZmE0NjgzYWFhYTAzNmI4NGMxMjVhNjpaQVA6%0AVQ%3D%3D%0A; path=/
+Content-Type: text/html
+content-length: 4046
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (4046 bytes)</summary>
+				
+				<pre><code>&lt;BODY bgColor=#ffffff leftMargin=0 topMargin=0 MARGINHEIGHT=&quot;0&quot; MARGINWIDTH=&quot;0&quot;&gt;
+
+&lt;TABLE cellSpacing=0 cellPadding=0 width=760 bgColor=#004b2c border=0&gt;
+  &lt;TBODY&gt;
+  &lt;TR&gt;
+    &lt;TD width=326 bgColor=#004b2c&gt;
+&lt;IMG height=60 alt=&quot;BadStore.net&quot; hspace=0 src=&quot;/images/BadStore.jpg&quot;
+width=350
+border=0&gt;
+  &lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;
+&lt;TABLE cellSpacing=0 cellPadding=0 width=760 border=0&gt;
+  &lt;TBODY&gt;
+  &lt;TR vAlign=top align=left&gt;
+    &lt;TD vAlign=top width=143 bgColor=#ecece0&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=143 bgColor=#004b2c border=0&gt;
+        &lt;FORM name=search onsubmit=/cgi-bin/badstore.cgi 
+        method=get&gt; 
+        &lt;TBODY&gt;
+        &lt;TR&gt;
+          &lt;TD vAlign=top width=143 colSpan=3&gt;
+            &lt;TABLE cellSpacing=0 cellPadding=0 width=143 border=0&gt;
+              &lt;TBODY&gt;
+              &lt;TR bgColor=#004b2c&gt;
+                &lt;/TR&gt;
+              &lt;TR vAlign=center bgColor=#004b2c width=&quot;138&quot;&gt;
+                &lt;TD class=normal width=94 height=30&gt;&amp;nbsp;&lt;INPUT class=normal 
+                  maxLength=60 size=10 name=searchquery&gt; &lt;/TD&gt;
+		&lt;font color=yellow size=2 face=Arial&gt;&lt;Center&gt;&lt;B&gt;Quick Item Search&lt;/B&gt;&lt;/Center&gt;&lt;/font&gt;
+                &lt;TD width=44&gt;
+                  &lt;BR&gt;&lt;INPUT type=hidden value=&#39;search&#39; name=&#39;action&#39;&gt; 
+                  &lt;INPUT 
+                  onclick=&quot;Go Search&quot; type=image height=25 alt=&quot;Go Search&quot; 
+                  width=44 
+                  src=&quot;/images/index.gif&quot; 
+                  border=0&gt;&lt;/A&gt;&lt;/TD&gt;&lt;/TR&gt;
+              &lt;TR bgColor=#004b2c&gt;
+                &lt;/TR&gt;
+              &lt;TR&gt;
+                &lt;TD colSpan=2&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/FORM&gt;&lt;/TABLE&gt;&lt;/TD&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#ecece0&gt;
+          
+          &lt;TD class=normal width=135&gt;&lt;BR&gt; 
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi&quot;&gt;Home &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=whatsnew&quot;&gt;What&#39;s New &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=guestbook&quot;&gt;Sign Our Guestbook &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=viewprevious&quot;&gt;View Previous Orders &lt;BR&gt;&lt;/A&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=aboutus&quot;&gt;About Us &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=myaccount&quot;&gt;My Account&lt;/A&gt;&lt;BR&gt;&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=loginregister&quot;&gt;Login / Register&lt;/A&gt;&lt;BR&gt;
+		&lt;Center&gt;&lt;P&gt;&lt;HR&gt;&lt;B&gt;- Suppliers Only -&lt;/B&gt;&lt;P&gt;&lt;/Center&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=supplierlogin&quot;&gt;Supplier
+Login&lt;/A&gt;&lt;BR&gt;
+		&lt;A HREF=&quot;/DoingBusiness/contract.doc&quot;&gt;Supplier Contract&lt;/A&gt;&lt;BR&gt;
+		&lt;A HREF=&quot;/Procedures/UploadProc.html&quot;&gt;Supplier Procedures&lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;&lt;HR&gt;
+            &lt;Center&gt;&lt;B&gt;&lt;i&gt;- Reference -&lt;/i&gt;&lt;/B&gt;&lt;/Center&gt;&lt;p&gt;
+		&lt;A HREF=&quot;/BadStore_net_v1_2_Manual.pdf&quot;&gt;&lt;FONT SIZE=-2&gt;&lt;i&gt;BadStore.net Manual
+v1.2&lt;/i&gt;&lt;/FONT&gt;&lt;/A&gt;&lt;BR&gt;
+		&lt;A HREF=&quot;/scanbot/scanbot.html&quot;&gt;&lt;/A&gt;
+		&lt;P&gt;
+		&lt;HR&gt;
+		&lt;/TD&gt;&lt;/TR&gt;
+
+&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;/TD&gt;
+    &lt;TD width=1 bgColor=#ecece0&gt; 
+      &lt;/TD&gt;
+    &lt;TD width=615&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=614 border=0&gt;
+        &lt;TBODY&gt;
+        &lt;TR&gt;
+          &lt;TD bgColor=#333333&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=614 border=0&gt;
+        &lt;TBODY&gt;
+        &lt;TR bgColor=#ecece0&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#ecece0&gt;
+          &lt;TD class=normal width=550 height=20&gt;&amp;nbsp;
+&lt;IFRAME name=&quot;bsheader&quot; src=&quot;bsheader.cgi&quot; height=27 width=450 marginheight=0 marginwidth=0 scrolling=&quot;no&quot; noresize&gt;&lt;/IFRAME&gt;
+            &lt;/TD&gt;
+          &lt;TD class=normal width=120&gt;&lt;IMG SRC=&quot;/images/cart.jpg&quot;&gt;&lt;A
+HREF=&quot;/cgi-bin/badstore.cgi?action=cartview&quot;&gt;View Cart&lt;/A&gt;&lt;/TD&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#333333&gt;
+          &lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;FONT FACE=&#39;Arial&#39;&gt;
+&lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML//EN&quot;&gt;
+&lt;HTML&gt;&lt;HEAD&gt;&lt;TITLE&gt;Welcome to BadStore.net v1.2.3s - The most insecure store on the &#39;Net!&lt;/TITLE&gt;
+&lt;/HEAD&gt;&lt;BODY&gt;&lt;center&gt;&lt;H1&gt;&lt;font color=#004b2c&gt;Welcome to BadStore.net!&lt;/font&gt;&lt;/H1&gt;&lt;HR&gt;&lt;P&gt;&lt;IMG BORDER=&quot;0&quot; SRC=&quot;/images/store1.jpg&quot;&gt;&lt;/center&gt;&lt;P&gt;&lt;HR&gt;&lt;P&gt;&lt;BR&gt;&lt;Center&gt;&lt;FONT SIZE=2, FACE=&#39;Times&#39;&gt;BadStore v1.2.3s - Copyright &amp;#169; 2004-2005&lt;/Center&gt;
+&lt;/BODY&gt;&lt;/HTML&gt;</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>SSOid</code></pre></td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>SSOid</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Se trata de una alerta informativa y no de una vulnerabilidad, por lo que no hay nada que corregir.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				<li id="alerts--risk-0-confidence-1">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Informativo</span>, <span>Confidence</span>=<span
+							class="confidence-level">Baja</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://www.badstore.net</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-11">Atributo de elemento HTML controlable por el usuario (XSS potencial)</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://www.badstore.net/?action=search&amp;searchquery=ZAP</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A1_2017-Injection.html">OWASP_2017_A01</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/A03_2021-Injection/">OWASP_2021_A03</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/20.html">CWE-20</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>Esta comprobación examina la entrada proporcionada por el usuario en parámetros de cadenas de consulta y datos POST para identificar dónde podrían estar controlados ciertos valores de atributos HTML. Esto proporciona detección de puntos calientes para XSS (cross-site scripting) que requerirán una revisión adicional por parte de un analista de seguridad para determinar la explotabilidad.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>Se han encontrado valores de atributos HTML controlados por el usuario. Intente inyectar caracteres especiales para ver si es posible XSS. La página en la siguiente URL parece incluir una entrada de usuario en una etiqueta [form] atributo [name] La entrada de usuario encontrada era:action=search El valor controlado por el usuario era:search.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (298 bytes)</summary>
+				
+				<pre><code>GET http://www.badstore.net/?action=search&amp;searchquery=ZAP HTTP/1.1
+host: www.badstore.net
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+referer: http://www.badstore.net/
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (257 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Date: Sat, 22 Nov 2025 19:04:00 GMT
+Server: Apache/1.3.28 (Unix) mod_ssl/2.8.15 OpenSSL/0.9.7c
+Last-Modified: Sun, 14 May 2006 21:16:23 GMT
+ETag: &quot;14d-dff-44679e27&quot;
+Accept-Ranges: bytes
+Content-Length: 3583
+Content-Type: text/html
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (3583 bytes)</summary>
+				
+				<pre><code>&lt;HTML&gt;&lt;HEAD&gt;&lt;TITLE&gt;Welcome to BadStore.net v1.2.3s&lt;/TITLE&gt;&lt;/HEAD&gt;
+
+&lt;BODY bgColor=#ffffff leftMargin=0 topMargin=0 MARGINHEIGHT=&quot;0&quot; MARGINWIDTH=&quot;0&quot;&gt;
+
+&lt;TABLE cellSpacing=0 cellPadding=0 width=760 bgColor=#004b2c border=0&gt;
+  &lt;TBODY&gt;
+  &lt;TR&gt;
+    &lt;TD width=326 bgColor=#004b2c&gt;
+&lt;IMG height=60 alt=&quot;BadStore.net&quot; hspace=0 src=&quot;/images/BadStore.jpg&quot;
+width=350
+border=0&gt;
+  &lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;
+&lt;TABLE cellSpacing=0 cellPadding=0 width=760 border=0&gt;
+  &lt;TBODY&gt;
+  &lt;TR vAlign=top align=left&gt;
+    &lt;TD vAlign=top width=143 bgColor=#ecece0&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=143 bgColor=#004b2c border=0&gt;
+        &lt;FORM name=search onsubmit=/cgi-bin/badstore.cgi 
+        method=get&gt; 
+        &lt;TBODY&gt;
+        &lt;TR&gt;
+          &lt;TD vAlign=top width=143 colSpan=3&gt;
+            &lt;TABLE cellSpacing=0 cellPadding=0 width=143 border=0&gt;
+              &lt;TBODY&gt;
+              &lt;TR bgColor=#004b2c&gt;
+                &lt;/TR&gt;
+              &lt;TR vAlign=center bgColor=#004b2c width=&quot;138&quot;&gt;
+                &lt;TD class=normal width=94 height=30&gt;&amp;nbsp;&lt;INPUT class=normal 
+                  maxLength=60 size=10 name=searchquery&gt; &lt;/TD&gt;
+		&lt;font color=yellow size=2 face=Arial&gt;&lt;Center&gt;&lt;B&gt;Quick Item Search&lt;/B&gt;&lt;/Center&gt;&lt;/font&gt;
+                &lt;TD width=44&gt;
+                  &lt;BR&gt;&lt;INPUT type=hidden value=&#39;search&#39; name=&#39;action&#39;&gt; 
+                  &lt;INPUT 
+                  onclick=&quot;Go Search&quot; type=image height=25 alt=&quot;Go Search&quot; 
+                  width=44 
+                  src=&quot;/images/index.gif&quot; 
+                  border=0&gt;&lt;/A&gt;&lt;/TD&gt;&lt;/TR&gt;
+              &lt;TR bgColor=#004b2c&gt;
+                &lt;/TR&gt;
+              &lt;TR&gt;
+                &lt;TD colSpan=2&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/FORM&gt;&lt;/TABLE&gt;&lt;/TD&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#ecece0&gt;
+          
+          &lt;TD class=normal width=135&gt;&lt;BR&gt; 
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi&quot;&gt;Home &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=whatsnew&quot;&gt;What&#39;s New &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=guestbook&quot;&gt;Sign Our Guestbook &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=viewprevious&quot;&gt;View Previous Orders &lt;BR&gt;&lt;/A&gt;
+		&lt;P&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=aboutus&quot;&gt;About Us &lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=myaccount&quot;&gt;My Account&lt;/A&gt;&lt;BR&gt;&lt;P&gt;
+		&lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=loginregister&quot;&gt;Login / Register&lt;/A&gt;&lt;BR&gt;
+		&lt;Center&gt;&lt;P&gt;&lt;HR&gt;&lt;B&gt;- Suppliers Only -&lt;/B&gt;&lt;P&gt;&lt;/Center&gt;
+            &lt;A HREF=&quot;/cgi-bin/badstore.cgi?action=supplierlogin&quot;&gt;Supplier
+Login&lt;/A&gt;&lt;BR&gt;
+		&lt;P&gt;&lt;HR&gt;
+            &lt;Center&gt;&lt;B&gt;&lt;i&gt;- Reference -&lt;/i&gt;&lt;/B&gt;&lt;/Center&gt;&lt;p&gt;
+		&lt;A HREF=&quot;/BadStore_net_v1_2_Manual.pdf&quot;&gt;&lt;FONT SIZE=-2&gt;&lt;i&gt;BadStore.net Manual
+v1.2&lt;/i&gt;&lt;/FONT&gt;&lt;/A&gt;&lt;BR&gt;
+		&lt;A HREF=&quot;/scanbot/scanbot.html&quot;&gt;&lt;/A&gt;
+		&lt;P&gt;
+		&lt;HR&gt;
+		&lt;/TD&gt;&lt;/TR&gt;
+
+&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;/TD&gt;
+    &lt;TD width=1 bgColor=#ecece0&gt; 
+      &lt;/TD&gt;
+    &lt;TD width=615&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=614 border=0&gt;
+        &lt;TBODY&gt;
+        &lt;TR&gt;
+          &lt;TD bgColor=#333333&gt;&lt;/TD&gt;&lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;
+      &lt;TABLE cellSpacing=0 cellPadding=0 width=614 border=0&gt;
+        &lt;TBODY&gt;
+        &lt;TR bgColor=#ecece0&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#ecece0&gt;
+          &lt;TD class=normal width=550 height=20&gt;&amp;nbsp;
+            &lt;/TD&gt;
+          &lt;TD class=normal width=120&gt;&lt;IMG SRC=&quot;/images/cart.jpg&quot;&gt;&lt;A
+HREF=&quot;/cgi-bin/badstore.cgi?action=cartview&quot;&gt;View Cart&lt;/A&gt;&lt;/TD&gt;&lt;/TR&gt;
+        &lt;TR bgColor=#333333&gt;
+          &lt;/TR&gt;&lt;/TBODY&gt;&lt;/TABLE&gt;&lt;FONT FACE=&#39;Arial&#39;&gt;
+
+&lt;center&gt;&lt;H1&gt;Welcome to BadStore.net!&lt;/H1&gt;&lt;HR&gt;&lt;P&gt;&lt;IMG BORDER=&quot;0&quot; SRC=&quot;/images/store1.jpg&quot;&gt;&lt;/center&gt;&lt;P&gt;&lt;HR&gt;&lt;P&gt;&lt;BR&gt;&lt;Center&gt;&lt;FONT SIZE=2, FACE=&#39;Times&#39;&gt;BadStore v1.2.3s - Copyright &amp;#169; 2004-2006&lt;/Center&gt;
+&lt;/BODY&gt;&lt;/HTML&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>action</code></pre></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Válida la entrada y sanea la salida antes de escribirla en cualquier atributo HTML.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				  
+			</ol>
+		</section>
+
+		<section id="appendix" class="appendix">
+			<h2>Appendix</h2>
+
+			<section id="alert-types" class="alert-types">
+				<h3>Alert Types</h3>
+				<p class="alert-types-intro">This section contains additional information on the types of alerts in the report.</p>
+				<ol>
+					<li
+						id="alert-type-0">
+						<h4>SQL Injection - MySQL</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by an active scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/40018/">Inyección SQL</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/89.html">89</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>19</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html">https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-1">
+						<h4>Ausencia de Tokens Anti-CSRF</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10202/">Ausencia de Tokens Anti-CSRF</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/352.html">352</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>9</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html">https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html</a></li>
+										<li><a
+											href="https://cwe.mitre.org/data/definitions/352.html">https://cwe.mitre.org/data/definitions/352.html</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-2">
+						<h4>Cabecera Content Security Policy (CSP) no configurada</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10038/">Cabecera Content Security Policy (CSP) no configurada</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/693.html">693</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>15</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP">https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP</a></li>
+										<li><a
+											href="https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html">https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html</a></li>
+										<li><a
+											href="https://www.w3.org/TR/CSP/">https://www.w3.org/TR/CSP/</a></li>
+										<li><a
+											href="https://w3c.github.io/webappsec-csp/">https://w3c.github.io/webappsec-csp/</a></li>
+										<li><a
+											href="https://web.dev/articles/csp">https://web.dev/articles/csp</a></li>
+										<li><a
+											href="https://caniuse.com/#feat=contentsecuritypolicy">https://caniuse.com/#feat=contentsecuritypolicy</a></li>
+										<li><a
+											href="https://content-security-policy.com/">https://content-security-policy.com/</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-3">
+						<h4>Directory Browsing (Exploración de directorios)</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by an active scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/0/">Directory Browsing (Exploración de directorios)</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/548.html">548</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>48</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://httpd.apache.org/docs/current/mod/core.html#options">https://httpd.apache.org/docs/current/mod/core.html#options</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-4">
+						<h4>Falta de cabecera Anti-Clickjacking</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10020/">Cabecera Anti-Clickjacking</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/1021.html">1021</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>15</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Frame-Options">https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Frame-Options</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-5">
+						<h4>Cookie Sin Flag HttpOnly</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10010/">Cookie Sin Flag HttpOnly</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/1004.html">1004</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>13</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://owasp.org/www-community/HttpOnly">https://owasp.org/www-community/HttpOnly</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-6">
+						<h4>Cookie sin el atributo SameSite</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10054/">Cookie sin el atributo SameSite</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/1275.html">1275</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>13</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://datatracker.ietf.org/doc/html/draft-ietf-httpbis-cookie-same-site">https://datatracker.ietf.org/doc/html/draft-ietf-httpbis-cookie-same-site</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-7">
+						<h4>El servidor filtra información de versión a través del campo &quot;Server&quot; del encabezado de respuesta HTTP</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10036/">Cabecera de Respuesta del Servidor HTTP</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/497.html">497</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>13</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://httpd.apache.org/docs/current/mod/core.html#servertokens">https://httpd.apache.org/docs/current/mod/core.html#servertokens</a></li>
+										<li><a
+											href="https://learn.microsoft.com/en-us/previous-versions/msp-n-p/ff648552(v=pandp.10)">https://learn.microsoft.com/en-us/previous-versions/msp-n-p/ff648552(v=pandp.10)</a></li>
+										<li><a
+											href="https://www.troyhunt.com/shhh-dont-let-your-response-headers/">https://www.troyhunt.com/shhh-dont-let-your-response-headers/</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-8">
+						<h4>Falta encabezado X-Content-Type-Options</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10021/">Falta encabezado X-Content-Type-Options</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/693.html">693</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>15</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)">https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)</a></li>
+										<li><a
+											href="https://owasp.org/www-community/Security_Headers">https://owasp.org/www-community/Security_Headers</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-9">
+						<h4>Revelación de IP privada</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/2/">Revelación de IP privada</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/497.html">497</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>13</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://datatracker.ietf.org/doc/html/rfc1918">https://datatracker.ietf.org/doc/html/rfc1918</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-10">
+						<h4>Aplicación Web Moderna</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10109/">Aplicación Web Moderna</a>)
+									</span>   
+								</td>
+							</tr>
+							
+							
+							
+						</table>
+					</li>
+					<li
+						id="alert-type-11">
+						<h4>Atributo de elemento HTML controlable por el usuario (XSS potencial)</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10031/">Atributo de elemento HTML controlable por el usuario (XSS potencial)</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/20.html">20</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>20</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html">https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-12">
+						<h4>Petición de Autenticación Identificada</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10111/">Petición de Autenticación Identificada</a>)
+									</span>   
+								</td>
+							</tr>
+							
+							
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/authentication-helper/auth-req-id/">https://www.zaproxy.org/docs/desktop/addons/authentication-helper/auth-req-id/</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-13">
+						<h4>Respuesta de Gestión de Sesión Identificada</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10112/">Respuesta de Gestión de Sesión Identificada</a>)
+									</span>   
+								</td>
+							</tr>
+							
+							
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/authentication-helper/session-mgmt-id/">https://www.zaproxy.org/docs/desktop/addons/authentication-helper/session-mgmt-id/</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+				</ol>
+			</section>
+		</section>
+		 
+	</main>
+</body>
+</html>
+
+
+
